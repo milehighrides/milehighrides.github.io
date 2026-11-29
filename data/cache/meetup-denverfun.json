@@ -1,28 +1,8 @@
 [
  {
-  "UID": "event_316571265@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
-  "DTSTART": [
-   "2026-11-28T10:00",
-   false
-  ],
-  "DTEND": [
-   "2026-11-28T12:30",
-   false
-  ],
-  "SUMMARY": "\ud83e\udd7e Trail Time | Fall Colors Finale\ud83c\udf41 \ud83c\udfc1 | \ud83e\udd83Turkey Trot w/Brenda",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n\ud83e\udd7e **Trail Time \\| Fall Colors** \ud83c\udf41\ud83c\udf42 is a volunteer-led, biweekly hiking series to stay active, explore Colorado, and connect with fellow hikers! Hikes range from Easy to Hard.\n\n**\u2728 We create the space \u2014 you bring the energy!** Come solo or bring friends, and get ready to **hike, explore, and connect!** \ud83d\ude4c\n\n\ud83d\udc65 **Limited spots!** Please update your RSVP early if plans change. **Reliable RSVPs get priority!** \ud83d\ude0a\n\n**\ud83d\udccd THIS WEEK'S HIKE: TURKEY TROT TRAIL**\n\n**\ud83e\udd7e \\~3.4 mi \u2022 \u2197\ufe0f \\~807 ft gain \u2022 \ud83d\udd04 Loop \u2022 \ud83d\udcaa Easy/Moderate \u2022 \ud83d\udd52 \\~2 hrs**\n\n**Let's burn some turkey calories! \ud83e\udd83\ud83d\udd25** What better way to celebrate Thanksgiving weekend than with a Turkey Trot? Enjoy some fresh air, scenic trails, and a little post-feast exercise! \ud83e\udd7e\ud83c\udf41\n\n\ud83d\ude97 **CARPOOLING** \ud83d\ude4c\n\n\ud83d\udccd **Meet:** Green benches near Section DD at Wooly Mammoth Park & Ride (follow event pin).\n\n\ud83d\udd57 **Meet:** 10 AM\n\ud83d\ude99 **Depart:** 10:10 AM sharp\n\u26fd **Passengers:** Please chip in for gas!\n\n**\ud83e\udd7e Boots hit the trail: 10:25 AM**\n\ud83d\udc36 **Dogs:** Welcome!\n\ud83d\udebb **Restrooms:** Available\n\n**\ud83d\uddfa\ufe0f Route (AllTrails):**\n\ud83e\udd83 [View Turkey Trot Trail ](https://www.alltrails.com/trail/us/colorado/turkey-trot-trail)\n\n**\ud83d\udcf2 Navigation & Buddy System:** Download the AllTrails route for offline use. Hiking faster or slower than the group? Buddy up with someone at a similar pace and stick together when possible!\n\n**\u2615\ufe0f OPTIONAL POST-HIKE TEA & HOT CHOCOLATE SOCIAL**\n\nStick around for warm drinks and good company! Bring your favorite mug and tea or hot cocoa mix. I\u2019ll bring the hot water! \ud83e\uded6",
-  "URL": "https://www.meetup.com/denverfun/events/316571265/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20260915T200647Z",
-  "LAST-MODIFIED": "20260915T200647Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317462085@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-11-29T06:00",
    false
@@ -42,7 +22,7 @@
  {
   "UID": "event_316136921@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-11-29T15:00",
    false
@@ -62,7 +42,7 @@
  {
   "UID": "event_317139299@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-11-30T18:00",
    false
@@ -82,7 +62,7 @@
  {
   "UID": "event_317140253@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-11-30T18:50",
    false
@@ -102,7 +82,7 @@
  {
   "UID": "event_317390281@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-12-01T18:00",
    false
@@ -122,7 +102,7 @@
  {
   "UID": "event_317241635@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-12-01T18:45",
    false
@@ -142,7 +122,7 @@
  {
   "UID": "event_317127992@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-12-02T17:45",
    false
@@ -162,7 +142,7 @@
  {
   "UID": "event_317127993@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-12-02T18:00",
    false
@@ -180,9 +160,29 @@
   "CLASS": "PUBLIC"
  },
  {
+  "UID": "event_317625077@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261129T125019Z",
+  "DTSTART": [
+   "2026-12-02T18:30",
+   false
+  ],
+  "DTEND": [
+   "2026-12-02T21:00",
+   false
+  ],
+  "SUMMARY": "\ud83c\udccf EUCHRE NIGHT: Play the Midwest's Favorite Card Game!",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nMissing your Buffalo, NY roots? Feeling nostalgic for the Midwest? Or have absolutely no idea what a ***left bower*** is, but want to find out?\n\n**Then pull up a chair\u2014Euchre Night is for you!**\nJoin us for a casual evening of cards, drinks, friendly competition, and questionable strategic decisions to celebrate the beloved card game that Midwesterners have been aggressively teaching their friends/family for years. This event will be held at \ud83d\udccd\\*\\*[Schoolyard Beer Garden](https://maps.app.goo.gl/ZM9fHLM676DhYMft9)\\*\\* in the indoor seating area. There is usually free street parking or low-cost lot parking, and no pressure if you need to leave before 9:00 PM. We sometimes go until 9:30 if things get competitive!\n\n**Never played before? No problem!** Beginners are absolutely welcome, and we'll teach you everything you need to know\u2014from \"trump\" and \"bowers\" to why someone just looked personally offended when you didn't follow suit (\"reneging\").\nAlready a Euchre pro? Come find your people, grab a partner, and show us what you've got!\nWe often rotate tables and partners throughout the evening so you'll have opportunities to meet new people, play a few hands, and perhaps discover your new favorite card-game rival.\n\n\ud83d\udc49 Click **[here](https://www.youtube.com/watch?v=GUPr8U3iXA8)** for a euchre overview/intro\n\n\ud83c\udfc6 **And stay tuned!** As our Euchre community grows, we may occasionally shake things up with friendly, low-stakes tournaments, prizes, and other special events.\n**Come for the cards. Stay for the camaraderie. Leave arguing about whether you should have called trump.** \ud83c\udccf\ud83c\udf7a\n\n*PLEASE NOTE:* Euchre is played in groups of 4, so we need at least 4 participants per event to avoid canceling. The venue location may be subject to change and event dates may be adjusted once the Buffalo Bills' regular season begins. Bills Mafia for life! \ud83e\uddac",
+  "URL": "https://www.meetup.com/denverfun/events/317625077/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261129T045419Z",
+  "LAST-MODIFIED": "20261129T045419Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_317423334@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261128T124958Z",
+  "DTSTAMP": "20261129T125019Z",
   "DTSTART": [
    "2026-12-03T18:00",
    false
