@@ -120,6 +120,25 @@
  },
  {
   "DTSTART": [
+   "2026-12-13T10:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-13T13:30",
+   false
+  ],
+  "DTSTAMP": "20261201T000447Z",
+  "CREATED": "20261201T000447Z",
+  "LAST-MODIFIED": "20261201T000447Z",
+  "UID": "10001823-1797156000-1797168600@bicyclecolorado.org",
+  "SUMMARY": "Bervena Ciclista",
+  "DESCRIPTION": "Bici Libre and all the amazing collaborators are so excited to see you all on Sunday, December 13th. \nIt looks like we\u2019re in for cloudy weather, with temperatures in the high 30s to low 40s Sunday morning. We recommend dressing in layers and wearing sweat-wicking fabrics (like polyester) rather than cotton. Don\u2019t forget your gloves and something to keep your ears warm! A light jacket or windbreaker is also a good idea, especially before we get moving. \nA few details for Sunday 13th: \nMeet-up:\u00a0 Bikes Together \u2013 Sun Valley location at 2617 W Holden Pl, Denver, CO.\nDeparture: We\u2019ll head to the trail at 10:30ish.\nVolunteers:\u00a0We\u2019ll have many volunteers there to help!\nRoute: https://ridewithgps.com/routes/57922667?via=_j7HS2u_o-ViQ_n8VqnzUg \nWhat to bring:\nThe route(s) loaded on your phone or navigation device\nA working bike (don\u2019t forget your ABCs \u2013 check your tire air pressure, your brakes, and lube your chain)\nA helmet\nEnough nutrition & water for your body and needs (maybe more than you need, especially with heat)\nLayers (and somewhere to put them), depending on weather\nSunscreen \u2013 It\u2019s Colorado, enough said!\nA good attitude\nExtra tube\u00a0that fits your tire\u00a0(even if you\u2019re tubeless)\na DISH to share: we would love to enjoy food from all over the world, so make sure you bring something to share.\nPlease bring your own reusable plate, utensils, and cup to help cut down on single-use waste. \nOne additional note: Parking can be tricky if all of us will be parking in the area \u2026 so please plan accordingly and give yourself a little extra time to find a spot. \nYou don\u2019t have to ride to join the party with El Salvaje \nIf you haven\u2019t already completed the waiver, please take a moment to fill that out before Friday \nhttps://waiver.smartwaiver.com/e/Hkb6yhG2VmDojuraogLMCo/And if your plans have changed and you\u2019re no longer able to attend, please cancel your Eventbrite registration so someone else has the opportunity to join us. \nIf you have any questions, feel free to reach out by email. We\u2019re looking forward to a fun morning together riding, chatting and then sharing a meal and dancing!",
+  "URL": "https://bicyclecolorado.org/event/bervena-ciclista/",
+  "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Group Rides",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/11/88015-1.png"
+ },
+ {
+  "DTSTART": [
    "2026-12-16T07:30",
    false
   ],
