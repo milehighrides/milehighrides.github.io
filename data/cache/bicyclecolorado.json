@@ -1,27 +1,6 @@
 [
  {
   "DTSTART": [
-   "2026-12-02T07:30",
-   false
-  ],
-  "DTEND": [
-   "2026-12-02T09:00",
-   false
-  ],
-  "DTSTAMP": "20260820T022435Z",
-  "CREATED": "20260723T025405Z",
-  "LAST-MODIFIED": "20260820T022435Z",
-  "UID": "10001435-1796196600-1796202000@bicyclecolorado.org",
-  "SUMMARY": "Rise n Ride Commuter Group Bicycle Rides",
-  "DESCRIPTION": "Join Community Cycles for Rise n\u2019 Ride, a free weekly group bike ride designed to help people build confidence biking for transportation. Whether you\u2019re new to commuting by bike or looking for a supportive group to ride with, everyone is welcome. The ride meets every Wednesday morning at the US 36/McCaslin Park-n-Ride (North Side) at 7:20am and follows a comfortable pace with experienced ride leaders. Learn more about bike commuting, connect with fellow riders, and discover how biking can become part of your daily routine.",
-  "URL": "https://bicyclecolorado.org/event/rise-n-ride-commuter-group-bicycle-rides/2026-12-02/",
-  "LOCATION": "McCaslin Park n Ride, Superior, CO, United States",
-  "CATEGORIES": "Group Rides",
-  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/07/Rise-N-Ride-Flyer.png",
-  "ORGANIZER": "MAILTO:sandee@communitycycles.org"
- },
- {
-  "DTSTART": [
    "2026-12-05",
    true
   ],
@@ -127,15 +106,17 @@
    "2026-12-13T13:30",
    false
   ],
-  "DTSTAMP": "20261201T000447Z",
+  "DTSTAMP": "20261202T201153Z",
   "CREATED": "20261201T000447Z",
-  "LAST-MODIFIED": "20261201T000447Z",
+  "LAST-MODIFIED": "20261202T201153Z",
   "UID": "10001823-1797156000-1797168600@bicyclecolorado.org",
   "SUMMARY": "Bervena Ciclista",
   "DESCRIPTION": "Bici Libre and all the amazing collaborators are so excited to see you all on Sunday, December 13th. \nIt looks like we\u2019re in for cloudy weather, with temperatures in the high 30s to low 40s Sunday morning. We recommend dressing in layers and wearing sweat-wicking fabrics (like polyester) rather than cotton. Don\u2019t forget your gloves and something to keep your ears warm! A light jacket or windbreaker is also a good idea, especially before we get moving. \nA few details for Sunday 13th: \nMeet-up:\u00a0 Bikes Together \u2013 Sun Valley location at 2617 W Holden Pl, Denver, CO.\nDeparture: We\u2019ll head to the trail at 10:30ish.\nVolunteers:\u00a0We\u2019ll have many volunteers there to help!\nRoute: https://ridewithgps.com/routes/57922667?via=_j7HS2u_o-ViQ_n8VqnzUg \nWhat to bring:\nThe route(s) loaded on your phone or navigation device\nA working bike (don\u2019t forget your ABCs \u2013 check your tire air pressure, your brakes, and lube your chain)\nA helmet\nEnough nutrition & water for your body and needs (maybe more than you need, especially with heat)\nLayers (and somewhere to put them), depending on weather\nSunscreen \u2013 It\u2019s Colorado, enough said!\nA good attitude\nExtra tube\u00a0that fits your tire\u00a0(even if you\u2019re tubeless)\na DISH to share: we would love to enjoy food from all over the world, so make sure you bring something to share.\nPlease bring your own reusable plate, utensils, and cup to help cut down on single-use waste. \nOne additional note: Parking can be tricky if all of us will be parking in the area \u2026 so please plan accordingly and give yourself a little extra time to find a spot. \nYou don\u2019t have to ride to join the party with El Salvaje \nIf you haven\u2019t already completed the waiver, please take a moment to fill that out before Friday \nhttps://waiver.smartwaiver.com/e/Hkb6yhG2VmDojuraogLMCo/And if your plans have changed and you\u2019re no longer able to attend, please cancel your Eventbrite registration so someone else has the opportunity to join us. \nIf you have any questions, feel free to reach out by email. We\u2019re looking forward to a fun morning together riding, chatting and then sharing a meal and dancing!",
   "URL": "https://bicyclecolorado.org/event/bervena-ciclista/",
+  "LOCATION": "Bikes Together, 1060 Osage St, Denver, 80204, United States",
   "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Group Rides",
-  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/11/88015-1.png"
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/11/88015-1.png",
+  "ORGANIZER": "MAILTO:ajpu@gabrielahydle.com"
  },
  {
   "DTSTART": [
@@ -724,6 +705,26 @@
  },
  {
   "DTSTART": [
+   "2027-05-28T14:00",
+   false
+  ],
+  "DTEND": [
+   "2027-05-30T17:00",
+   false
+  ],
+  "DTSTAMP": "20261202T200903Z",
+  "CREATED": "20261202T200833Z",
+  "LAST-MODIFIED": "20261202T200903Z",
+  "UID": "10001815-1811512800-1811696400@bicyclecolorado.org",
+  "SUMMARY": "Iron Horse Bicycle Classic",
+  "DESCRIPTION": "Every Memorial Day weekend, thousands of cyclists and spectators gather in Durango for one of the country\u2019s most iconic cycling events: the Iron Horse Bicycle Classic. \nRiders take on the historic narrow gauge steam train from Durango to Silverton, climbing two mountain passes above 10,000 feet through the heart of the San Juan Mountains. It\u2019s a test of endurance, grit, and speed, with breathtaking scenery along the way. \nSince 1971, this one-of-a-kind tradition has brought riders together to take on the demanding Durango to Silverton highway and become part of the Iron Horse story. \nWe also have a gravel event and a local favorite, a mountain bike race on world-renowned singletrack.",
+  "URL": "https://bicyclecolorado.org/event/iron-horse-bicycle-classic-2/",
+  "LOCATION": "Durango, CO",
+  "CATEGORIES": "Gravel,Mountain,Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/11/ihbc-full-badge-circle-black-rgb-135px-w-300ppi.webp"
+ },
+ {
+  "DTSTART": [
    "2027-06-02T07:30",
    false
   ],
@@ -933,6 +934,24 @@
  },
  {
   "DTSTART": [
+   "2027-07-31",
+   true
+  ],
+  "DTEND": [
+   "2027-08-01",
+   true
+  ],
+  "DTSTAMP": "20261202T200634Z",
+  "CREATED": "20261202T200634Z",
+  "LAST-MODIFIED": "20261202T200634Z",
+  "UID": "10001820-1816992000-1817078399@bicyclecolorado.org",
+  "SUMMARY": "Lucky Pie Criterium",
+  "DESCRIPTION": "It is back yet again! After a wildly successful revival in 2026, Lucky Pie Criterium is going to be bigger and better, featuring two confirmed fan zones, a larger expo, and fun for the whole family!",
+  "URL": "https://bicyclecolorado.org/event/lucky-pie-criterium-2/",
+  "CATEGORIES": "Road"
+ },
+ {
+  "DTSTART": [
    "2027-08-04T07:30",
    false
   ],
@@ -1098,6 +1117,26 @@
   "CATEGORIES": "Group Rides",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/07/Rise-N-Ride-Flyer.png",
   "ORGANIZER": "MAILTO:sandee@communitycycles.org"
+ },
+ {
+  "DTSTART": [
+   "2027-09-25",
+   true
+  ],
+  "DTEND": [
+   "2027-09-26",
+   true
+  ],
+  "DTSTAMP": "20261202T201623Z",
+  "CREATED": "20261202T201621Z",
+  "LAST-MODIFIED": "20261202T201623Z",
+  "UID": "10001825-1821830400-1821916799@bicyclecolorado.org",
+  "SUMMARY": "Denver Century Ride",
+  "DESCRIPTION": "Registration is now open for the 17th annual CommonSpirit Denver Century Ride! Join us on Saturday, September 25, 2027, for Denver\u2019s Epic Urban Cycling Adventure. To celebrate opening day, we\u2019re offering our biggest public registration discount of the year. Register before December 31, 2026, and save 25%. \nThere\u2019s nothing quite like seeing Denver from the saddle. One minute you\u2019re rolling past Union Station and Coors Field. On our longer routes, the skyline gives way to the foothills, with the red rock formations of Dinosaur Ridge and the sweeping views from Lookout Mountain waiting along the way. \nChoose from 25, 50, 85, or 100 miles. Make it a day out with friends or put a full century on your calendar. We\u2019ll have well-stocked aid stations and on-course support along the way, plus a Post Ride Street Party at The Avenues at Northfield where you can grab a bite, catch some live music, and trade stories from the ride. \nPick your distance, rally your riding crew, and give yourself a ride to look forward to in the year ahead. \nView Event Website to Learn More \nRegister",
+  "URL": "https://bicyclecolorado.org/event/denver-century-ride-2027/",
+  "LOCATION": "Denver, CO, Denver, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/09/090-From-the-Hip-Photo.jpg"
  },
  {
   "DTSTART": [
