@@ -1,48 +1,8 @@
 [
  {
-  "UID": "event_317423334@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
-  "DTSTART": [
-   "2026-12-03T18:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-03T22:00",
-   false
-  ],
-  "SUMMARY": "\ud83c\udfd3 Pickleball Social \u2013 All Levels Welcome! Make New Friends with Zhen !",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nReady to swap the couch for the court and make some awesome new friends?\nWhether you\u2019re a total beginner who just bought a paddle, an intermediate looking for a regular crew, or a seasoned expert ready to show off your spin, **this is your spot.**\n\nwe\u2019re gathering for casual, social, and fun pickleball. No pressure, no judgment\u2014just good vibes and great games.\n\n\\#\\#\\# \ud83d\udccd Where to Find Us\n\n* **Location:** Southpark Pickleball Complex\n* we usually meet on courts 18 and 19\n* **Address:** 400 W County Line Road, Highlands Ranch, CO 80129 *(Easy to find on GPS)*\n* **Exact Spot:** Look for Zhen and a group of friendly people holding paddles near the courts or under the shade structures! Read comments to see what courts we are on.\n* Text Zhen @ +19706319482 if you have any questions\n\n\\#\\#\\# \ud83d\udd52 When\n\n* Come when you can, leave when you must.\n\n\\#\\#\\# \ud83d\udc5f What to Expect\n\n* **19 Outdoor Courts:** Plenty of space to play. Courts 18 & 19 are drop-in play, stack paddle play\n* **All Skill Levels Welcome:** We love mixing beginners and intermediates to keep it social, but we can also set up competitive games for the experts.\n* **Open Rotation:** We\u2019ll rotate players after games so everyone gets a chance to play and meet new people.\n* **First-Come, First-Served:** The courts are public and unreserved, so flexibility is the name of the game!\n\n\\#\\#\\# \ud83c\udf92 What to Bring\n\n* [ ] **Your Paddle** (If you don't have one, message us\u2014someone might have a spare! I usually have a spare)\n* [ ] **Water / Hydration**\n* [ ] **Sunscreen & Hat** (Safety first!)\n* [ ] **A Good Attitude**\n* [ ] **Snacks to Share with Friends and Socialize**\n\n\\> **\u26a0\ufe0f Quick Note:** There\u2019s no official court sign-up needed\u2014just show up! However, **please RSVP here** so we can track rough numbers and know how many courts to claim.\n\nGot questions? Drop a comment or message Zhen directly. See you on the courts! \ud83c\udfd3\u2600\ufe0f\n\n**Categories:** Sports & Fitness \\| Pickleball \\| Outdoor Activities \\| Socializing & Making Friends",
-  "URL": "https://www.meetup.com/denverfun/events/317423334/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261114T012048Z",
-  "LAST-MODIFIED": "20261114T012048Z",
-  "CLASS": "PUBLIC"
- },
- {
-  "UID": "event_317526897@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
-  "DTSTART": [
-   "2026-12-04T09:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-04T12:00",
-   false
-  ],
-  "SUMMARY": "Friday Caffeine and Coworkers",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n\u2615 End the week somewhere better than your kitchen table.\nEvery Friday we take over a corner of a local coffee shop, grab a good drink, and get real work done side by side. Bring your laptop, your to-do list, or the project you keep promising yourself you'll finish. \ud83d\udcbb Remote workers, freelancers, founders, grad students, and anyone with a flexible Friday are welcome.\n\n\ud83d\udee0\ufe0f HOW IT WORKS\n\u2615 Arrive, order something, and say hi\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83c\udfaf Optional: share one thing you want to finish today, then check in on it before you leave\n\n\ud83d\ude4c WHY COME\nWorking alone all week gets old. A little shared focus makes the hours go faster, and the conversations on breaks tend to be the good kind: what people are building, where they're hiking this weekend, what they're reading, what they're working through. \ud83d\udcda\ud83e\udd7e\nIt's also the easiest way to meet the group if you haven't made it to a hike or pickleball night yet. No need to be \"on.\" Show up, do your thing, and connect when it feels natural. \ud83e\udd1d\n\n\ud83d\udcac Our WhatsApp community is invite-only, and invites happen in person. Come say hi and ask your organizer to add you!\n\n\ud83d\udcdd A FEW NOTES\n\ud83e\uddfe Please buy something. The shop is sharing its space with us, so let's be great guests.\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83d\udeaa Come and go as your day needs. Stay for an hour or the whole session.\n\ud83d\udeab This is coworking, not networking. Leave the pitch and the business cards at home and just get to know people.\n\ud83d\udcde Take calls outside so everyone else can stay focused.\n\n\ud83c\udfd4\ufe0f Lots of us head into the weekend with plans to get outside, so if you're looking for a trail or ski buddy for Saturday, this is a good place to find one. \u26f7\ufe0f See you Friday! \u2615\u2728",
-  "URL": "https://www.meetup.com/denverfun/events/317526897/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261121T161447Z",
-  "LAST-MODIFIED": "20261121T161447Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_316246105@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-04T10:00",
    false
@@ -62,7 +22,7 @@
  {
   "UID": "event_317127995@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-04T17:00",
    false
@@ -82,7 +42,7 @@
  {
   "UID": "event_317646445@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-04T18:00",
    false
@@ -102,7 +62,7 @@
  {
   "UID": "event_317249616@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-05T06:00",
    false
@@ -122,7 +82,7 @@
  {
   "UID": "event_317387972@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-05T10:00",
    false
@@ -142,7 +102,7 @@
  {
   "UID": "event_317619295@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-05T17:00",
    false
@@ -162,7 +122,7 @@
  {
   "UID": "event_317584660@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-06T17:00",
    false
@@ -182,7 +142,7 @@
  {
   "UID": "event_317139300@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261203T143304Z",
+  "DTSTAMP": "20261204T202159Z",
   "DTSTART": [
    "2026-12-07T18:00",
    false
@@ -197,6 +157,46 @@
   "STATUS": "CONFIRMED",
   "CREATED": "20261026T004727Z",
   "LAST-MODIFIED": "20261026T004727Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317651014@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261204T202159Z",
+  "DTSTART": [
+   "2026-12-07T18:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-07T22:00",
+   false
+  ],
+  "SUMMARY": "\ud83c\udfd3 Pickleball Social \u2013 All Levels Welcome! Make New Friends with Zhen !",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nReady to swap the couch for the court and make some awesome new friends?\nWhether you\u2019re a total beginner who just bought a paddle, an intermediate looking for a regular crew, or a seasoned expert ready to show off your spin, **this is your spot.**\n\nwe\u2019re gathering for casual, social, and fun pickleball. No pressure, no judgment\u2014just good vibes and great games.\n\n\\#\\#\\# \ud83d\udccd Where to Find Us\n\n* **Location:** Southpark Pickleball Complex\n* we usually meet on courts 18 and 19\n* **Address:** 400 W County Line Road, Highlands Ranch, CO 80129 *(Easy to find on GPS)*\n* **Exact Spot:** Look for Zhen and a group of friendly people holding paddles near the courts or under the shade structures! Read comments to see what courts we are on.\n* Text Zhen @ +19706319482 if you have any questions\n\n\\#\\#\\# \ud83d\udd52 When\n\n* Come when you can, leave when you must.\n\n\\#\\#\\# \ud83d\udc5f What to Expect\n\n* **19 Outdoor Courts:** Plenty of space to play. Courts 18 & 19 are drop-in play, stack paddle play\n* **All Skill Levels Welcome:** We love mixing beginners and intermediates to keep it social, but we can also set up competitive games for the experts.\n* **Open Rotation:** We\u2019ll rotate players after games so everyone gets a chance to play and meet new people.\n* **First-Come, First-Served:** The courts are public and unreserved, so flexibility is the name of the game!\n\n\\#\\#\\# \ud83c\udf92 What to Bring\n\n* [ ] **Your Paddle** (If you don't have one, message us\u2014someone might have a spare! I usually have a spare)\n* [ ] **Water / Hydration**\n* [ ] **Sunscreen & Hat** (Safety first!)\n* [ ] **A Good Attitude**\n* [ ] **Snacks to Share with Friends and Socialize**\n\n\\> **\u26a0\ufe0f Quick Note:** There\u2019s no official court sign-up needed\u2014just show up! However, **please RSVP here** so we can track rough numbers and know how many courts to claim.\n\nGot questions? Drop a comment or message Zhen directly. See you on the courts! \ud83c\udfd3\u2600\ufe0f\n\n**Categories:** Sports & Fitness \\| Pickleball \\| Outdoor Activities \\| Socializing & Making Friends",
+  "URL": "https://www.meetup.com/denverfun/events/317651014/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261130T223238Z",
+  "LAST-MODIFIED": "20261130T223238Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317690864@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261204T202159Z",
+  "DTSTART": [
+   "2026-12-07T18:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-07T20:00",
+   false
+  ],
+  "SUMMARY": "\ud83c\udccf EUCHRE NIGHT: Play the Midwest's Favorite Card Game!",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nMissing your Buffalo, NY roots? Feeling nostalgic for the Midwest? Or have absolutely no idea what a ***left bower*** is, but want to find out?\n\n**Then pull up a chair\u2014Euchre Night is for you!**\nJoin us for a casual evening of cards, drinks, friendly competition, and questionable strategic decisions to celebrate the beloved card game that Midwesterners have been aggressively teaching their friends/family for years. This event will be held at \ud83d\udccd\\*\\*[Schoolyard Beer Garden](https://maps.app.goo.gl/ZM9fHLM676DhYMft9)\\*\\* in the indoor seating area. There is usually free street parking or low-cost lot parking, and no pressure if you need to leave before 9:00 PM. We sometimes go until 9:30 if things get competitive!\n\n**Never played before? No problem!** Beginners are absolutely welcome, and we'll teach you everything you need to know\u2014from \"trump\" and \"bowers\" to why someone just looked personally offended when you didn't follow suit (\"reneging\").\nAlready a Euchre pro? Come find your people, grab a partner, and show us what you've got!\nWe often rotate tables and partners throughout the evening so you'll have opportunities to meet new people, play a few hands, and perhaps discover your new favorite card-game rival.\n\n\ud83d\udc49 Click **[here](https://www.youtube.com/watch?v=GUPr8U3iXA8)** for a euchre overview/intro\n\n\ud83c\udfc6 **And stay tuned!** As our Euchre community grows, we may occasionally shake things up with friendly, low-stakes tournaments, prizes, and other special events.\n**Come for the cards. Stay for the camaraderie. Leave arguing about whether you should have called trump.** \ud83c\udccf\ud83c\udf7a\n\n*PLEASE NOTE:* Euchre is played in groups of 4, so we need at least 4 participants per event to avoid canceling. The venue location may be subject to change and event dates may be adjusted once the Buffalo Bills' regular season begins. Bills Mafia for life! \ud83e\uddac",
+  "URL": "https://www.meetup.com/denverfun/events/317690864/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261203T182100Z",
+  "LAST-MODIFIED": "20261203T182100Z",
   "CLASS": "PUBLIC"
  }
 ]
