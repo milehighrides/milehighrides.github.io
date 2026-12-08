@@ -1,8 +1,28 @@
 [
  {
+  "UID": "event_317725383@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261208T012002Z",
+  "DTSTART": [
+   "2026-12-09T16:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-09T18:30",
+   false
+  ],
+  "SUMMARY": "\ud83c\udf7f\ud83d\udcfd\ufe0f \ud83c\udf84 Christmas at the Movies with Friends \u2013 \" Drummer Boy\"",
+  "DESCRIPTION": "WOMEN'S FUN BIKING/E-BIKING, WALKING & MORE!!\nHello Ladies,\n\ud83c\udf7f **Movie Meetup \u2013 Drummer Boy!**\n**Rated PG-13**\n**Running time: 2 hours and 9 minutes**\n**Meet at your purchased seat at 4:00 PM**\n**Wednesday, December 9**\n**Regal SouthGlenn**\n**6901 S. Vine Street, Centennial**\n\nI know this is somewhat short notice, but it looks like the **Drummer** **Boy** movie may be leaving theaters soon, and I don't want to miss seeing it! I thought this would be a great movie to see and it would be fun to get together for an afternoon movie before it's gone.\n\n**About the Movie**\n*Drummer Boy* is a musical historical fiction drama from the creative team behind the Christian music group FOR KING + COUNTRY. **The movie includes Christian themes and has received very positive audience reviews**. The movie explores themes of faith, forgiveness, freedom, family and reconciliation.\n\n**I just wanted to make everyone aware of the Christian content ahead of time.**\n\n**Tickets & Seating**\nI will be purchasing my ticket in advance. Once you RSVP, I'll send you my seat number so you can purchase a ticket near me. I recommend purchasing your ticket as soon as possible so we have a better chance of sitting together. **When you get your seat number, please text me your seat number. Thanks!!** Also, the movie is 2 hours an 7 minutes so with the advertising/previews it might be 2 1/2 hours total.\n\nAs always, if I don't have your cell number, please private message it to me and I will send you mine. Thanks!!\ud83d\ude0a\n\nLooking forward to getting together and enjoying a movie with you ladies during this special time of year! \ud83c\udf84\nVicky E.",
+  "URL": "https://www.meetup.com/womens-fun-biking-group/events/317725383/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261206T164049Z",
+  "LAST-MODIFIED": "20261206T164049Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_317295755@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2026-12-10T11:00",
    false
@@ -22,7 +42,7 @@
  {
   "UID": "event_317719539@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2026-12-11T10:00",
    false
@@ -42,7 +62,7 @@
  {
   "UID": "event_304704393@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2027-03-29T18:00",
    false
@@ -62,7 +82,7 @@
  {
   "UID": "event_300436019@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2029-01-01T13:00",
    false
@@ -82,7 +102,7 @@
  {
   "UID": "event_300630382@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
@@ -102,7 +122,7 @@
  {
   "UID": "event_300630407@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261206T195410Z",
+  "DTSTAMP": "20261208T012002Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
