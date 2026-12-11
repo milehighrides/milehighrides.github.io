@@ -1,28 +1,8 @@
 [
  {
-  "UID": "event_317683137@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
-  "DTSTART": [
-   "2026-12-09T19:30",
-   false
-  ],
-  "DTEND": [
-   "2026-12-09T21:30",
-   false
-  ],
-  "SUMMARY": "Snow Season Kickoff: Trip Planning Night  (Cross Posted)",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nThe snow guns are on. Come help us plan the winter. Join us on wednesday for a relaxed evening talking through group ski trips, the Sunday ski carpools starting in November, and the rest of what we're putting together for the season.\n\nIf you're even a maybe on a trip, or just thinking of joining far a day of skiing, this is the night to come. The best trips happen with people you've already shared a chairlift with, and this is where that starts.\n\nTrips already on the books:\n\ud83c\udfd4\ufe0f ASPEN: DEC 11 TO 14 Trip is full!\n\n\ud83c\udf55 Crested Butte: Jan 29-31st signups close Dec 15th!\n\n\ud83c\udf36\ufe0f TAOS: FEB 19 TO 21, 2027 Taos is known for steep, challenging terrain, with plenty of friendlier runs too. Adobe town, great food. Trip is nearly at capacity.\n\n\u2744\ufe0f ALSO ON THE WINTER CALENDAR Ski Sundays, our carpool ski days out of the Wooly Mammoth Park-n-Ride, start around thanksgiving:\nSnowshoe outings are coming too, for anyone who'd rather explore the snow on foot.\n\nRSVP & ATTENDANCE Come solo, most people do. Or bring a friend who skis or rides. Plans change, we get it. Please be respectful and update your RSVP if you cannot make it.",
-  "URL": "https://www.meetup.com/denverfun/events/317683137/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261203T042511Z",
-  "LAST-MODIFIED": "20261203T042511Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317527264@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-11T09:00",
    false
@@ -42,7 +22,7 @@
  {
   "UID": "event_317411334@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-11T10:00",
    false
@@ -62,7 +42,7 @@
  {
   "UID": "event_317646927@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-11T18:00",
    false
@@ -82,7 +62,7 @@
  {
   "UID": "event_317361151@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-11T18:30",
    false
@@ -102,7 +82,7 @@
  {
   "UID": "event_317334536@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-12T06:00",
    false
@@ -122,7 +102,7 @@
  {
   "UID": "event_317755303@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-12T12:45",
    false
@@ -142,7 +122,7 @@
  {
   "UID": "event_317299128@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-14T18:00",
    false
@@ -162,7 +142,7 @@
  {
   "UID": "event_317720666@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-14T18:00",
    false
@@ -182,7 +162,7 @@
  {
   "UID": "event_317600930@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261210T022808Z",
+  "DTSTAMP": "20261211T052143Z",
   "DTSTART": [
    "2026-12-16T17:45",
    false
@@ -197,6 +177,26 @@
   "STATUS": "CONFIRMED",
   "CREATED": "20261127T011237Z",
   "LAST-MODIFIED": "20261127T011237Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317363522@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261211T052143Z",
+  "DTSTART": [
+   "2026-12-16T19:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-16T21:00",
+   false
+  ],
+  "SUMMARY": "The Grizzly \ud83c\udf39 Line Dance Lessons",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n* **7:00 PM:** Line Dancing Lesson ($5 admission, includes live music entry) if you bring cash the line goes quicker.\n* **8:00 PM:** Live band/music and open dancing on the main floor. *(Alternative: Skip the lesson and join the main floor at 8:00 PM).*\n* **Post-Class:** Country Swing Class available for an additional $10.00 (partners provided if you don't have one).\n* **Parking:** Free on-site parking available.\n\nAll levels are welcome the lessons are a mix of newbies and regulars.",
+  "URL": "https://www.meetup.com/denverfun/events/317363522/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261110T005613Z",
+  "LAST-MODIFIED": "20261110T005613Z",
   "CLASS": "PUBLIC"
  }
 ]
