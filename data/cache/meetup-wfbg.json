@@ -1,8 +1,28 @@
 [
  {
+  "UID": "event_317801652@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261213T035831Z",
+  "DTSTART": [
+   "2026-12-15T10:45",
+   false
+  ],
+  "DTEND": [
+   "2026-12-15T14:00",
+   false
+  ],
+  "SUMMARY": "Dinosaur Ridge & Mount Carbon \u2013 An Adventurous Lunch Ride",
+  "DESCRIPTION": "WOMEN'S FUN BIKING/E-BIKING, WALKING & MORE!!\nHello Ladies,\nLet's enjoy a fun and adventurous ride with some great climbs, beautiful scenery, and a delicious lunch in Morrison!\n\n**E-Bike Riders & Advanced Traditional Bike Riders**\n**Distance:** Approximately 24 miles\n**Terrain:** Two hills and one mountain climb\n**Speed:** Approximately 15 mph or a little faster at times\n**Meeting Time:** 10:45 AM\n**Rollout Time:** 11:00 AM\n\n**Our Cycling Adventure:**\nWe'll meet at The Stone House and head west along the Bear Creek Trail, beginning with a climb up Kumpfmiller Hill, which has a moderate incline.\nWe'll continue along the Bear Creek Trail, cross Morrison Road, and follow the bike paths along both sides of C-470 toward Dinosaur Ridge. Here, we'll enjoy a more challenging climb, ride down the other side, and then reverse direction for another climb and descent.\nAfter conquering Dinosaur Ridge, we'll make our way back toward Morrison for a well-deserved lunch at The Cow!\nFollowing lunch, we'll continue our loop heading east before tackling our final climb, Mount Carbon. It's a modest mountain that's steep enough to give us a sense of adventure and accomplishment while still being enjoyable to climb. We'll then make our way back to The Stone House.\n\n**Good to Know:**\nOur route features smooth, well-paved trails throughout. There is one street crossing at Morrison Road, two small street crossings near the Alameda Bridge, and the remaining crossings are low-traffic.\n\n**Lunch at The Cow & Limited Attendance:**\nWe are limiting this ride to four members because there are only a few places where we can securely lock our bikes and keep them in view while dining.\nOur first choice will be the open-wall patio room, followed by the front dining room or the front outdoor patio, depending on availability. Wherever we sit, we'll try to select a table that allows us to keep an eye on our locked bikes.\n\n**Please Bring Your Bike Lock!**\nWhenever possible, secure your bike to the sturdy fence posts or top rail rather than the thin wire sections. A longer lock will make it easier to secure your bike to the strongest parts of the fence.\nPlease check the weather and dress appropriately for the ride.\n\n**Contact & Emergency Information:**\nIf I don't already have your cell number, please send it to me in a private message, and I'll reply with mine. Please also make sure your emergency contact information is clearly labeled inside your helmet.\n\n**A Few Friendly Reminders:**\n\\~ This is a participate-at-your-own-risk event. By signing up, you acknowledge that you are solely responsible for your own safety.\n\\~ Please keep your RSVP up to date as a courtesy to all members.\n\\~ If you have any questions, feel free to text me or leave a comment.\nLooking forward to a wonderful day of cycling, climbing, dining, and enjoying each other's company!\nSee you there!!\nVicky E.",
+  "URL": "https://www.meetup.com/womens-fun-biking-group/events/317801652/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261212T172500Z",
+  "LAST-MODIFIED": "20261212T172500Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_317796074@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261212T051102Z",
+  "DTSTAMP": "20261213T035831Z",
   "DTSTART": [
    "2026-12-17T11:00",
    false
@@ -22,7 +42,7 @@
  {
   "UID": "event_304704393@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261212T051102Z",
+  "DTSTAMP": "20261213T035831Z",
   "DTSTART": [
    "2027-11-02T18:00",
    false
@@ -42,7 +62,7 @@
  {
   "UID": "event_300436019@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261212T051102Z",
+  "DTSTAMP": "20261213T035831Z",
   "DTSTART": [
    "2029-01-01T13:00",
    false
@@ -62,7 +82,7 @@
  {
   "UID": "event_300630382@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261212T051102Z",
+  "DTSTAMP": "20261213T035831Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
@@ -82,7 +102,7 @@
  {
   "UID": "event_300630407@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261212T051102Z",
+  "DTSTAMP": "20261213T035831Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
