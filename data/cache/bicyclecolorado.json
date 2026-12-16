@@ -210,6 +210,27 @@
  },
  {
   "DTSTART": [
+   "2027-02-08T08:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-08T11:00",
+   false
+  ],
+  "DTSTAMP": "20261215T183752Z",
+  "CREATED": "20261215T183734Z",
+  "LAST-MODIFIED": "20261215T183752Z",
+  "UID": "10001833-1802073600-1802084400@bicyclecolorado.org",
+  "SUMMARY": "Safe Streets Lobby Day",
+  "DESCRIPTION": "Join us for the Bicycle Colorado 2027 Safe Streets at the Capitol event to meet with Colorado legislators to share your story and advocate for safer streets for bicyclists. We\u2019ll equip you with everything you need\u2014training, resources, and support\u2014so you can feel confident every mile of the way. Each year, we gather people from across Colorado to meet at the Colorado State Capitol for our lobby day event. Together, we can make a difference and make our voices heard. \nRegistration for Safe Streets Day is free and open to the public. It includes coffee, tea, and a light breakfast. The event will also include an introductory session with information on current legislation and how the process works. \n\nLocation: Colorado State Capitol \u2013 200 East Colfax, Denver, Old Supreme Court Chambers on the second floor\nCheck-In: 7:45-8 am\nLeave time for parking and security\nParking: Lot on the east side of the Capitol off Grant Street; also metered parking on streets\nSecurity: South and north sides of the building\n\nAdditional information and registration coming soon.",
+  "URL": "https://bicyclecolorado.org/event/safe-streets-lobby-day-2027/",
+  "LOCATION": "Colorado State Capitol, 200 E Colfax Avenue, Denver, CO, 80203, United States",
+  "CATEGORIES": "Community, Outreach, Advocacy & Festivals",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2025/12/SafeStreetsCapitolDesignImageV2-scaled.webp",
+  "ORGANIZER": "MAILTO:info@bicyclecolorado.org"
+ },
+ {
+  "DTSTART": [
    "2027-02-10T07:30",
    false
   ],
@@ -502,6 +523,26 @@
  },
  {
   "DTSTART": [
+   "2027-05-01T07:00",
+   false
+  ],
+  "DTEND": [
+   "2027-05-01T20:00",
+   false
+  ],
+  "DTSTAMP": "20261215T184008Z",
+  "CREATED": "20261215T184008Z",
+  "LAST-MODIFIED": "20261215T184008Z",
+  "UID": "10001832-1809154800-1809201600@bicyclecolorado.org",
+  "SUMMARY": "The Taco Bell Century",
+  "DESCRIPTION": "For the 4th year in a row, we gather for 100 miles and 10 Taco Bells, all from the comfort of your saddle.\nAt each stop, you refuel with Taco Bell \u2014 the official fuel of questionable athletic decisions. Whether you\u2019re a seasoned century rider or just here for the chalupas, this ride is for you. \nEntry is free, but donations to our nonprofit partner, Bicycle Colorado, are recommended. Bring your bike and your appetite. See the website for more details.",
+  "URL": "https://bicyclecolorado.org/event/the-taco-bell-century-2027/",
+  "LOCATION": "WI",
+  "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/R0002275-scaled.webp"
+ },
+ {
+  "DTSTART": [
    "2027-05-05T07:30",
    false
   ],
@@ -624,6 +665,26 @@
   "CATEGORIES": "Group Rides",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/07/Rise-N-Ride-Flyer.png",
   "ORGANIZER": "MAILTO:sandee@communitycycles.org"
+ },
+ {
+  "DTSTART": [
+   "2027-06-04",
+   true
+  ],
+  "DTEND": [
+   "2027-06-06",
+   true
+  ],
+  "DTSTAMP": "20261215T184225Z",
+  "CREATED": "20261215T184225Z",
+  "LAST-MODIFIED": "20261215T184225Z",
+  "UID": "10001830-1812067200-1812239999@bicyclecolorado.org",
+  "SUMMARY": "Shrikes and Bikes",
+  "DESCRIPTION": "Join us in Lincoln County on June 5, 2027, as we celebrate Colorado\u2019s shortgrass prairie! \nBeginning in Genoa, riders will follow a scenic, beginner\u2011friendly route through agricultural lands, renewable energy sites, wildlife habitat, and historic landmarks, including the newly renovated World\u2019s Wonder View Tower. Participants will meet ranchers, conservationists, and local leaders along the way and hear stories about stewardship, rural economies, and the changing landscapes of the eastern plains. The Lincoln County Cattlewomen will also have lunch available at the finish line! \nOpen to cyclists of all experience levels, this event highlights collaboration, community, and the enduring importance of Colorado\u2019s working lands. \nRegistration includes welcome reception on June 4th, SAG support, aid stations support (water, snacks, restrooms, education), SWAG items. \nRoute options will be available on ridewithgps.com!\nLong Route, Short Route, Kids Route \nParticipants are also invited to kick off the event with us in Hugo on June 5th to pick up rider materials and tour the historic Union Pacific Roundhouse!",
+  "URL": "https://bicyclecolorado.org/event/shrikes-and-bikes-2/",
+  "LOCATION": "Genoa, CO, Genoa, United States",
+  "CATEGORIES": "Gravel,Youth",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/Save-the-Date-ECGC-Bike-Ride-2027.webp"
  },
  {
   "DTSTART": [
@@ -935,6 +996,27 @@
   "CATEGORIES": "Group Rides",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/07/Rise-N-Ride-Flyer.png",
   "ORGANIZER": "MAILTO:sandee@communitycycles.org"
+ },
+ {
+  "DTSTART": [
+   "2027-09-03",
+   true
+  ],
+  "DTEND": [
+   "2027-09-07",
+   true
+  ],
+  "DTSTAMP": "20261215T184408Z",
+  "CREATED": "20261215T184408Z",
+  "LAST-MODIFIED": "20261215T184408Z",
+  "UID": "10001827-1819929600-1820275199@bicyclecolorado.org",
+  "SUMMARY": "Midwest Tandem Rally 2027",
+  "DESCRIPTION": "Join tandem enthusiasts from across the country for the 51st Annual Midwest Tandem Rally, September 3\u20136, 2027, in beautiful Wausau, Wisconsin! Spend four days exploring the area by road tandem, with routes that wind past sparkling lakes and rivers, through peaceful forests and wetlands, and over scenic rolling countryside. Prefer dirt? Gravel options are available on Saturday and Sunday. \nThe fun doesn\u2019t stop when you leave the saddle. Enjoy social activities, educational sessions, and vendors showcasing the latest tandem gear and art. Whether you\u2019re a seasoned captain and stoker or new to riding two-up, you\u2019ll find friendly company, memorable scenery, and a welcoming community. \nExtend your adventure with the optional Post-MTR Tour: four days of riding our favorite routes through north central Wisconsin. \nReserve your spot and learn more at https://midwesttandemrally.com/.",
+  "URL": "https://bicyclecolorado.org/event/midwest-tandem-rally-2027/",
+  "LOCATION": "Holiday Inn & Suites, Rothschild, WI, 1000 Imperial Avenue, Rothschild, WI, 54474, United States",
+  "CATEGORIES": "Gravel,Group Rides,Multi-Day Tour,Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/MTR-2027-Logo-5000px-scaled.webp",
+  "ORGANIZER": "MAILTO:midwesttandemrally2027@gmail.com"
  },
  {
   "DTSTART": [

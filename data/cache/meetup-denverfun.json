@@ -2,7 +2,7 @@
  {
   "UID": "event_317600930@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-16T17:45",
    false
@@ -22,7 +22,7 @@
  {
   "UID": "event_317363522@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-16T19:00",
    false
@@ -42,7 +42,7 @@
  {
   "UID": "event_317603075@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-18T09:00",
    false
@@ -62,7 +62,7 @@
  {
   "UID": "event_316948028@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-18T10:00",
    false
@@ -82,7 +82,7 @@
  {
   "UID": "event_317573607@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-18T19:00",
    false
@@ -102,7 +102,7 @@
  {
   "UID": "event_317504153@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-20T06:00",
    false
@@ -122,7 +122,7 @@
  {
   "UID": "event_317460203@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-20T17:00",
    false
@@ -142,7 +142,7 @@
  {
   "UID": "event_317665956@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-21T18:00",
    false
@@ -160,9 +160,29 @@
   "CLASS": "PUBLIC"
  },
  {
+  "UID": "event_317843169@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261216T053556Z",
+  "DTSTART": [
+   "2026-12-21T18:55",
+   false
+  ],
+  "DTEND": [
+   "2026-12-21T20:00",
+   false
+  ],
+  "SUMMARY": "\ud83d\udc83 Gym Squad | FREE Zumba \ud83c\udfb6 (Denver) - Xmas Ed.",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**\ud83d\udc83 LET\u2019S DANCE, SWEAT & HAVE FUN! \ud83c\udfb6\ud83d\udd25**\n\nNo dance experience needed! Just bring water, good vibes, and your best moves! Come solo or bring friends! **\ud83d\ude4c**\n\n**\u2728 We create the space \u2014 you bring the energy!**\n\n**\ud83d\udd56 Mondays @ 7 PM \\|** Aerobics Room\n**\ud83d\udc4b Meet @ 6:55 PM** by the couches across from the front desk.\n\n**\ud83c\udf9f\ufe0f FREE GUEST PASSES!**\n**First-time visitors:** Grab your [FREE 1-Day Trial Pass](https://vasafitness.com/trial/) on Monday! It's valid for 24 hours after activation, so don't activate it too early!\n\n\ud83d\udc49 Select **VASA (Jewell & Sheridan)** when registering.\n\n\ud83d\udcf1 Bring a photo ID! VASA will text your pass. No text? The front desk can look you up by phone number.\n\n\ud83d\udcaa **Want to join VASA?**\nSave on membership with my referral link!\nhttps://vasa.fitness/swzb4vtv\n\n**\u2728 MORE THAN JUST ZUMBA!**\n\nCome early or stay after to enjoy:\n\n\ud83c\udfca Pool & hot tub \\| \ud83e\uddd6 Sauna & steam room\n\ud83c\udfc0 Basketball \\| \ud83c\udfcb\ufe0f Gym equipment\n\n\u26a0\ufe0f Some amenities and classes may be restricted with the free guest pass.\n\n\ud83d\udc65 **Limited spots!** Plans change? No worries! Just update your RSVP early so someone else can join. Reliable RSVPs get priority! \ud83d\ude4c",
+  "URL": "https://www.meetup.com/denverfun/events/317843169/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261216T014935Z",
+  "LAST-MODIFIED": "20261216T014935Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_317695852@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
+  "DTSTAMP": "20261216T053556Z",
   "DTSTART": [
    "2026-12-23T17:45",
    false
@@ -177,26 +197,6 @@
   "STATUS": "CONFIRMED",
   "CREATED": "20261204T011230Z",
   "LAST-MODIFIED": "20261204T011230Z",
-  "CLASS": "PUBLIC"
- },
- {
-  "UID": "event_313784702@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261215T093213Z",
-  "DTSTART": [
-   "2026-12-23T20:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-23T23:00",
-   false
-  ],
-  "SUMMARY": "Stampede Ladies Night \u2013 Country Dancing & Free Drinks! \ud83e\udd20\ud83d\udc83",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**Social Country Dancing at Stampede \u2013 Ladies Night Special!**\nJoin the Denver Fun Young Adults crew (20s\u201340s) for a fun Wednesday night of country line dancing, partner dancing, and great vibes at the iconic Stampede Club!\n\n**Event Highlights**:\n\n* **Ladies Night perks** \u2014 Ladies get **2 free drinks** with entry!\n* **Free dance lessons** \u2014 Line dancing starts at 6:30 PM (with instructor Laurie Burkhardt or similar\u2014beginner-friendly!).\n* **Social dancing** \u2014 The floor heats up around 7:30\u20138 PM and goes late. I usually arrive around 8 PM or later to jump straight into the social part\u2014perfect if you're not doing lessons.\n* **Music & Vibe** \u2014 Live country DJ, huge dance floor, mechanical bull, multiple bars, and a mix of line dancing + two-step/partner dancing. Casual, energetic, and welcoming to all levels.\n* **Food & Extras** \u2014 Grill menu available (burgers, wings, etc.) if you get hungry.\n\n**Details**:\n\n* **Date**: Every Wednesday (I'll probably do once a month)\n* **Time**: Doors open at 6:00 PM \\| Lessons 6:30\u20137:30 PM \\| Social dancing \\~8 PM onward\n\n(I show up around 8:30-9 pm because that's when it gets busy, and I have a small group beforehand)\n\n* **Location**: Stampede Club 2430 South Havana St., Aurora, CO 80014 (About 30\u201345 min drive from Castle Rock/Denver\u2014free parking lot!)\n* **Cover**: $10 (often discounted or waived for ladies on specials\u2014check door)\n* **Meetup Spot**: I'll try to gather by the tables close to the front of the Ladies/Men restrooms (right when you walk inside and enter the dance floor, I'm most likely to be dancing)\n\n**Tips for Newbies**:\n\n* Dress: Country casual (boots encouraged, jeans/comfy shoes for dancing)\n* Age: 21+ with valid ID\n* Bring: Comfortable dance shoes (no rubber soles), friends, and your energy!\n* First time? Arrive early for lessons or later like me\u2014no pressure!\n\nRSVP so we can spot you in the crowd! Tag friends who love country vibes or want to try line dancing. Let's boot-scoot and mingle! \ud83e\udd20\ud83d\udd7a\n\nQuestions? Comment below or DM me. See you on the dance floor!\n#DenverCountryDancing #StampedeLadiesNight #LineDancingDenver #DenverYoungAdults #CountryNightOut #DenverFun",
-  "URL": "https://www.meetup.com/denverfun/events/313784702/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20260315T173739Z",
-  "LAST-MODIFIED": "20260315T173739Z",
   "CLASS": "PUBLIC"
  }
 ]
