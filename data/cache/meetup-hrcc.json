@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "UID": "event_317854365@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261217T174034Z",
+  "DTSTART": [
+   "2026-12-20T10:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-20T13:00",
+   false
+  ],
+  "SUMMARY": "HRCC Road Ride - Hogback Loop",
+  "DESCRIPTION": "Highlands Ranch Cycling Club\nRoute = [https://www.strava.com/routes/3427058541898720712](https://www.strava.com/routes/3427058541898720712)\n\nPlease complete the following items before the ride:\n\n\\-\\-\\-Item \\#1\\-\\-\\-\n\nDownload, print completed waiver to PDF, and email to: hrccwaivers@gmail.com\n\nThis only has to be done once per year. Printed paper copies will NOT be accepted at the ride.\n\nWaiver PDF File: https://www.dropbox.com/s/m0bl3q1evv85j2j/Annual%20Membership%20Agreement_WaiverOnly.pdf?dl=0\n\n\\-\\-\\-Item \\#2\\-\\-\\-\n\nDownload the route to your cycling computer or phone (requires a Strava account - which is free).\n\nPlease look over the route so you have some general knowledge of the route and its length so you can come prepared with adequate food and water.\n\nThere are guides available online (https://youtu.be/DwG1yNn7Doo) that can be referenced if you need assistance for your device.\n\nIf you want to save the route to your profile on Strava, click the star icon next to the route name on the route page.\n\n\\-\\-\\-Item \\#3\\-\\-\\-\n\nIf you have confirmed as attending a ride and have to cancel, please update your RSVP or provide a comment.\n\n\\-\\-\\-Item \\#4\\-\\-\\-\n\nPlease check the meetup page the morning before for any updates, such as for weather or other last minute changes.\n\nWe are a no drop group with multiple regroup points along the route.",
+  "URL": "https://www.meetup.com/highlands-ranch-cycling-club/events/317854365/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261216T234203Z",
+  "LAST-MODIFIED": "20261216T234203Z",
+  "CLASS": "PUBLIC"
+ }
+]

@@ -1,48 +1,8 @@
 [
  {
-  "UID": "event_317600930@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
-  "DTSTART": [
-   "2026-12-16T17:45",
-   false
-  ],
-  "DTEND": [
-   "2026-12-16T19:15",
-   false
-  ],
-  "SUMMARY": "Running Group - Belleview Elementary School and Cherry Creek State Park",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**When and where**\nWe **leave** the Belleview Elementary School parking lot at **5:45 PM**, so please try to arrive a few minutes before then. If you are running late or can't find us, leave a comment or send a DM!\n\n**Pace and distance**\nOur typical run is around 4.5 miles at a steady 9-11:00 minute/mile pace. However, this varies depending on who shows up!\n\n**Group size**\nWe usually have around 5-10 people attend, depending on the weather and season. Many of us have been coming for years; some people come every week, while others come less frequently.\n\n**About us**\nThis is a small, dedicated running group that's been meeting consistently for several years (formerly under Colorado Runs). We're a friendly, tight-knit group that welcomes new members who are looking to make friends, train for races, or find consistent running partners.\n\nCome join us if this sounds like a good fit for your running goals! We look forward to meeting you!",
-  "URL": "https://www.meetup.com/denverfun/events/317600930/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261127T011237Z",
-  "LAST-MODIFIED": "20261127T011237Z",
-  "CLASS": "PUBLIC"
- },
- {
-  "UID": "event_317363522@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
-  "DTSTART": [
-   "2026-12-16T19:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-16T21:00",
-   false
-  ],
-  "SUMMARY": "The Grizzly \ud83c\udf39 Line Dance Lessons",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n* **7:00 PM:** Line Dancing Lesson ($5 admission, includes live music entry) if you bring cash the line goes quicker.\n* **8:00 PM:** Live band/music and open dancing on the main floor. *(Alternative: Skip the lesson and join the main floor at 8:00 PM).*\n* **Post-Class:** Country Swing Class available for an additional $10.00 (partners provided if you don't have one).\n* **Parking:** Free on-site parking available.\n\nAll levels are welcome the lessons are a mix of newbies and regulars.",
-  "URL": "https://www.meetup.com/denverfun/events/317363522/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261110T005613Z",
-  "LAST-MODIFIED": "20261110T005613Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317603075@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-18T09:00",
    false
@@ -62,7 +22,7 @@
  {
   "UID": "event_316948028@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-18T10:00",
    false
@@ -82,7 +42,7 @@
  {
   "UID": "event_317573607@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-18T19:00",
    false
@@ -102,7 +62,7 @@
  {
   "UID": "event_317504153@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-20T06:00",
    false
@@ -122,7 +82,7 @@
  {
   "UID": "event_317460203@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-20T17:00",
    false
@@ -142,7 +102,7 @@
  {
   "UID": "event_317665956@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-21T18:00",
    false
@@ -162,7 +122,7 @@
  {
   "UID": "event_317843169@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-21T18:55",
    false
@@ -182,7 +142,7 @@
  {
   "UID": "event_317695852@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261216T204850Z",
+  "DTSTAMP": "20261217T174035Z",
   "DTSTART": [
    "2026-12-23T17:45",
    false
@@ -197,6 +157,46 @@
   "STATUS": "CONFIRMED",
   "CREATED": "20261204T011230Z",
   "LAST-MODIFIED": "20261204T011230Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_313784702@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261217T174035Z",
+  "DTSTART": [
+   "2026-12-23T20:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-23T23:00",
+   false
+  ],
+  "SUMMARY": "Stampede Ladies Night \u2013 Country Dancing & Free Drinks! \ud83e\udd20\ud83d\udc83",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**Social Country Dancing at Stampede \u2013 Ladies Night Special!**\nJoin the Denver Fun Young Adults crew (20s\u201340s) for a fun Wednesday night of country line dancing, partner dancing, and great vibes at the iconic Stampede Club!\n\n**Event Highlights**:\n\n* **Ladies Night perks** \u2014 Ladies get **2 free drinks** with entry!\n* **Free dance lessons** \u2014 Line dancing starts at 6:30 PM (with instructor Laurie Burkhardt or similar\u2014beginner-friendly!).\n* **Social dancing** \u2014 The floor heats up around 7:30\u20138 PM and goes late. I usually arrive around 8 PM or later to jump straight into the social part\u2014perfect if you're not doing lessons.\n* **Music & Vibe** \u2014 Live country DJ, huge dance floor, mechanical bull, multiple bars, and a mix of line dancing + two-step/partner dancing. Casual, energetic, and welcoming to all levels.\n* **Food & Extras** \u2014 Grill menu available (burgers, wings, etc.) if you get hungry.\n\n**Details**:\n\n* **Date**: Every Wednesday (I'll probably do once a month)\n* **Time**: Doors open at 6:00 PM \\| Lessons 6:30\u20137:30 PM \\| Social dancing \\~8 PM onward\n\n(I show up around 8:30-9 pm because that's when it gets busy, and I have a small group beforehand)\n\n* **Location**: Stampede Club 2430 South Havana St., Aurora, CO 80014 (About 30\u201345 min drive from Castle Rock/Denver\u2014free parking lot!)\n* **Cover**: $10 (often discounted or waived for ladies on specials\u2014check door)\n* **Meetup Spot**: I'll try to gather by the tables close to the front of the Ladies/Men restrooms (right when you walk inside and enter the dance floor, I'm most likely to be dancing)\n\n**Tips for Newbies**:\n\n* Dress: Country casual (boots encouraged, jeans/comfy shoes for dancing)\n* Age: 21+ with valid ID\n* Bring: Comfortable dance shoes (no rubber soles), friends, and your energy!\n* First time? Arrive early for lessons or later like me\u2014no pressure!\n\nRSVP so we can spot you in the crowd! Tag friends who love country vibes or want to try line dancing. Let's boot-scoot and mingle! \ud83e\udd20\ud83d\udd7a\n\nQuestions? Comment below or DM me. See you on the dance floor!\n#DenverCountryDancing #StampedeLadiesNight #LineDancingDenver #DenverYoungAdults #CountryNightOut #DenverFun",
+  "URL": "https://www.meetup.com/denverfun/events/313784702/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20260315T173739Z",
+  "LAST-MODIFIED": "20260315T173739Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317714304@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261217T174035Z",
+  "DTSTART": [
+   "2026-12-25T09:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-25T12:00",
+   false
+  ],
+  "SUMMARY": "Friday Caffeine and Coworkers",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n\u2615 End the week somewhere better than your kitchen table.\nEvery Friday we take over a corner of a local coffee shop, grab a good drink, and get real work done side by side. Bring your laptop, your to-do list, or the project you keep promising yourself you'll finish. \ud83d\udcbb Remote workers, freelancers, founders, grad students, and anyone with a flexible Friday are welcome.\n\n\ud83d\udee0\ufe0f HOW IT WORKS\n\u2615 Arrive, order something, and say hi\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83c\udfaf Optional: share one thing you want to finish today, then check in on it before you leave\n\n\ud83d\ude4c WHY COME\nWorking alone all week gets old. A little shared focus makes the hours go faster, and the conversations on breaks tend to be the good kind: what people are building, where they're hiking this weekend, what they're reading, what they're working through. \ud83d\udcda\ud83e\udd7e\nIt's also the easiest way to meet the group if you haven't made it to a hike or pickleball night yet. No need to be \"on.\" Show up, do your thing, and connect when it feels natural. \ud83e\udd1d\n\n\ud83d\udcac Our WhatsApp community is invite-only, and invites happen in person. Come say hi and ask your organizer to add you!\n\n\ud83d\udcdd A FEW NOTES\n\ud83e\uddfe Please buy something. The shop is sharing its space with us, so let's be great guests.\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83d\udeaa Come and go as your day needs. Stay for an hour or the whole session.\n\ud83d\udeab This is coworking, not networking. Leave the pitch and the business cards at home and just get to know people.\n\ud83d\udcde Take calls outside so everyone else can stay focused.\n\n\ud83c\udfd4\ufe0f Lots of us head into the weekend with plans to get outside, so if you're looking for a trail or ski buddy for Saturday, this is a good place to find one. \u26f7\ufe0f See you Friday! \u2615\u2728",
+  "URL": "https://www.meetup.com/denverfun/events/317714304/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261205T161842Z",
+  "LAST-MODIFIED": "20261205T161842Z",
   "CLASS": "PUBLIC"
  }
 ]
