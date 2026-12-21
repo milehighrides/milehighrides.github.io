@@ -1,6 +1,26 @@
 [
  {
   "DTSTART": [
+   "2027-01-14T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-14T19:00",
+   false
+  ],
+  "DTSTAMP": "20261221T185859Z",
+  "CREATED": "20261221T185858Z",
+  "LAST-MODIFIED": "20261221T185859Z",
+  "UID": "10001835-1799949600-1799953200@bicyclecolorado.org",
+  "SUMMARY": "2027 Legislative Briefing Virtual Community Meeting",
+  "DESCRIPTION": "Join us for a virtual community meeting to kick off the Colorado 2027 legislative session. We\u2019ll cover the bills we\u2019re supporting and share ways you can take action for safer biking. \nRegister Here",
+  "URL": "https://bicyclecolorado.org/event/2027-legislative-briefing-virtual-community-meeting/",
+  "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Virtual",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/LegislativeBriefingFacebookEventHeader2027.jpg",
+  "ORGANIZER": "MAILTO:info@bicyclecolorado.org"
+ },
+ {
+  "DTSTART": [
    "2027-02-06",
    true
   ],
@@ -97,7 +117,6 @@
   "SUMMARY": "The Taco Bell Century",
   "DESCRIPTION": "For the 4th year in a row, we gather for 100 miles and 10 Taco Bells, all from the comfort of your saddle.\nAt each stop, you refuel with Taco Bell \u2014 the official fuel of questionable athletic decisions. Whether you\u2019re a seasoned century rider or just here for the chalupas, this ride is for you. \nEntry is free, but donations to our nonprofit partner, Bicycle Colorado, are recommended. Bring your bike and your appetite. See the website for more details.",
   "URL": "https://bicyclecolorado.org/event/the-taco-bell-century-2027/",
-  "LOCATION": "WI",
   "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Road",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/R0002275-scaled.webp"
  },
@@ -157,7 +176,6 @@
   "SUMMARY": "Lucky Pie Criterium",
   "DESCRIPTION": "It is back yet again! After a wildly successful revival in 2026, Lucky Pie Criterium is going to be bigger and better, featuring two confirmed fan zones, a larger expo, and fun for the whole family!",
   "URL": "https://bicyclecolorado.org/event/lucky-pie-criterium-2/",
-  "LOCATION": "WI",
   "CATEGORIES": "Road"
  },
  {
