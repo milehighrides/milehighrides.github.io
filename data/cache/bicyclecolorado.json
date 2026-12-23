@@ -8,12 +8,12 @@
    "2027-01-14T19:00",
    false
   ],
-  "DTSTAMP": "20261221T185859Z",
+  "DTSTAMP": "20261222T193515Z",
   "CREATED": "20261221T185858Z",
-  "LAST-MODIFIED": "20261221T185859Z",
+  "LAST-MODIFIED": "20261222T193515Z",
   "UID": "10001835-1799949600-1799953200@bicyclecolorado.org",
   "SUMMARY": "2027 Legislative Briefing Virtual Community Meeting",
-  "DESCRIPTION": "Join us for a virtual community meeting to kick off the Colorado 2027 legislative session. We\u2019ll cover the bills we\u2019re supporting and share ways you can take action for safer biking. \nRegister Here",
+  "DESCRIPTION": "Join us for a virtual community meeting to kick off the Colorado 2027 legislative session. We\u2019ll cover the bills we\u2019re supporting and share ways you can take action for safer biking. \nA New Era at the Capitol: Join Us for Our 2027 Legislative Preview \nWhen the Colorado General Assembly convenes in January, the Capitol will feel different. A new administration will take office, and roughly one in five of the state\u2019s 100 legislators will be new to their seats. The balance of power has shifted, too: Democrats will hold 73 seats and Republicans 27, compared with 54 and 46 in 2017. \nWhat could all this change mean for bike and safe streets advocates? Join Bicycle Colorado for our 2027 Legislative Preview on January 14th to dig into that question and preview several bills that could impact Colorado\u2019s streets for years to come: \n\nE-motos. How Colorado regulates the high-powered electric motorcycles that are increasingly showing up in bike lanes and on trails.\nE-bikes. How to improve safety while protecting access for the thousands of Coloradans who ride legal e-bikes responsibly.\nTransportation funding. How the state pays for roads, transit, and the infrastructure that makes biking and walking safe and convenient.\n\nRegister Here",
   "URL": "https://bicyclecolorado.org/event/2027-legislative-briefing-virtual-community-meeting/",
   "CATEGORIES": "Community, Outreach, Advocacy & Festivals,Virtual",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/LegislativeBriefingFacebookEventHeader2027.jpg",
@@ -162,6 +162,27 @@
  },
  {
   "DTSTART": [
+   "2027-07-10",
+   true
+  ],
+  "DTEND": [
+   "2027-07-11",
+   true
+  ],
+  "DTSTAMP": "20261222T211130Z",
+  "CREATED": "20261222T211130Z",
+  "LAST-MODIFIED": "20261222T211130Z",
+  "UID": "10001840-1815177600-1815263999@bicyclecolorado.org",
+  "SUMMARY": "Triple Bypass",
+  "DESCRIPTION": "The Triple \u2013 118 miles, 10,800\u2019\n\n\n\n\n\n\n\n\nJoin a cycling legend through the heart of Colorado\u2014118 miles across three iconic Colorado mountain passes. Since 1988, the Triple has earned its bucket-list status by offering both demanding climbs and breathtaking alpine descents. \nThe classic Triple is a bucket-list event across the nation, and for good reason. Leaving from Evergreen, CO, and traveling over Juniper, Loveland, and Vail Pass. \nAll riders receive a limited-edition jersey or t-shirt, full support, a large medal, four aid stations, and a finish party featuring food and beer. \nThe Double \u2013 80 miles, 6,500\u2019\nNot quite ready for the full Triple? Try the 80-mile Double. Still a heck of a day on the bike. \nAt 8 am, law enforcement will lead all Double riders on the approximately 2-mile distance from Empire to the merge with the Triple Bypass course and continue over Loveland and Vail Passes for a challenging ride into Avon. Not quite ready for the full Triple? This one is for you. It\u2019s still not easy, but worth every mile. \nAll riders receive a limited-edition jersey or t-shirt, full support, a large medal, four aid stations, and a finish party featuring food and beer. \n\nBoth courses feature fully stocked aid stations, premium support, and car-free mountain passes. They\u2019ve got everything covered! \n\nRegistration opens January 1, 2027 \nRegister Here \nView Event Website",
+  "URL": "https://bicyclecolorado.org/event/triple-bypass-2027/",
+  "LOCATION": "Evergreen, CO, Evergreen, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/MHC_SS_A-281.webp",
+  "ORGANIZER": "MAILTO:info@shiftevents.org"
+ },
+ {
+  "DTSTART": [
    "2027-07-31",
    true
   ],
@@ -177,6 +198,48 @@
   "DESCRIPTION": "It is back yet again! After a wildly successful revival in 2026, Lucky Pie Criterium is going to be bigger and better, featuring two confirmed fan zones, a larger expo, and fun for the whole family!",
   "URL": "https://bicyclecolorado.org/event/lucky-pie-criterium-2/",
   "CATEGORIES": "Road"
+ },
+ {
+  "DTSTART": [
+   "2027-08-07",
+   true
+  ],
+  "DTEND": [
+   "2027-08-08",
+   true
+  ],
+  "DTSTAMP": "20261222T194105Z",
+  "CREATED": "20261222T194104Z",
+  "LAST-MODIFIED": "20261222T194105Z",
+  "UID": "10001836-1817596800-1817683199@bicyclecolorado.org",
+  "SUMMARY": "Copper Triangle",
+  "DESCRIPTION": "Based at Copper Mountain Resort in the heart of the Rockies, the famous Copper Triangle is a cycling classic. \nThis road ride is graced with breathtaking scenery, gorgeous roads, and three climbs over 10,000 feet. The 79-mile loop crests three Colorado mountain passes \u2013 Fremont Pass (Elev. 11,318\u2019), Tennessee Pass (Elev. 10,424\u2019) and Vail Pass (Elev. 10,662\u2019) \u2013 for a total elevation gain of 6,500 feet. \n \n\nRegister Here \nView Event Website",
+  "URL": "https://bicyclecolorado.org/event/copper-triangle-2027/",
+  "LOCATION": "Copper Mountain Resort, 509 Copper Road, Frisco, 80443, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/DJI_20250802071430_0539_D.webp",
+  "ORGANIZER": "MAILTO:support@theridecollective.com"
+ },
+ {
+  "DTSTART": [
+   "2027-08-14",
+   true
+  ],
+  "DTEND": [
+   "2027-08-15",
+   true
+  ],
+  "DTSTAMP": "20261222T194610Z",
+  "CREATED": "20261222T194609Z",
+  "LAST-MODIFIED": "20261222T194610Z",
+  "UID": "10001837-1818201600-1818287999@bicyclecolorado.org",
+  "SUMMARY": "Enchanted Circle",
+  "DESCRIPTION": "The Enchanted Circle Bicycle Tour offers participants the opportunity to ride some of the most scenic areas in the southwest. On both the 85 and 100-mile courses, cyclists will experience rewarding climbs, rolling hills, fast descents, and hairpin turns. Bounded by some of the most spectacular peaks in New Mexico, the Enchanted Circle Scenic Byway features the iconic mountain town of Red River, the Village of Questa, the soul of the Southwest in Taos, the four-season resort of Angel Fire, the summer-home community of Eagle Nest and the state\u2019s highest mountain road in Bobcat Pass. There\u2019s no better way to experience the raw, natural beauty of Northern New Mexico! \nThe tour includes full route support, stocked aid stations, music, food, and libations. \nSupported in part by Taos County Lodger\u2019s Tax. \n \n\nRegister Here \nView Event Website",
+  "URL": "https://bicyclecolorado.org/event/enchanted-circle-2027/",
+  "LOCATION": "Red River Conference Center, 101 River St., Red River, NM, 87558, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/TOD_6064Copy.jpg",
+  "ORGANIZER": "MAILTO:support@theridecollective.com"
  },
  {
   "DTSTART": [
@@ -198,6 +261,48 @@
   "CATEGORIES": "Gravel,Group Rides,Multi-Day Tour,Road",
   "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/MTR-2027-Logo-5000px-scaled.webp",
   "ORGANIZER": "MAILTO:midwesttandemrally2027@gmail.com"
+ },
+ {
+  "DTSTART": [
+   "2027-09-11",
+   true
+  ],
+  "DTEND": [
+   "2027-09-12",
+   true
+  ],
+  "DTSTAMP": "20261222T212241Z",
+  "CREATED": "20261222T212241Z",
+  "LAST-MODIFIED": "20261222T212241Z",
+  "UID": "10001839-1820620800-1820707199@bicyclecolorado.org",
+  "SUMMARY": "Tour Of The Moon",
+  "DESCRIPTION": "Tour of the Moon Ride Information\nTour of the Moon was made famous in the 1980s Coors Classic and later in the cycling movie American Flyers. Its legacy continues as one of the premier road cycling events in the western United States, which showcases the Colorado National Monument and its towering monoliths, sheer-walled red rock canyons, and panoramic views. \nA ride you can\u2019t do anywhere else. Tour of the Moon is the only organized bike event with permitted access to ride through Colorado National Monument, and it happens just once a year. For one morning, you get to roll past towering monoliths and sheer red rock canyons on Rim Rock Drive in a way few cyclists ever will. \n \n\nCourses\nTour of the Moon includes two courses, a 41-mile option and a 64-mile option. \n\nAll cyclists will start and finish at the Grand Junction Convention Center in downtown Grand Junction. The ride will begin with a spectacular trek through the Colorado National Monument. After exiting the Monument, riders may elect to tackle a metric century through the beautiful farm country and surrounding areas of Fruita, or hang a right and wind their way back to downtown by way of quaint country roads and a jaunt through the Redlands. \nRegistration\nTour of the Moon Registration is capped at 2,200 participants, so be sure to sign up early. A portion of registration fees supports One Riverfront and Bicycle Colorado. The Ride Collective\u2019s Tour of the Moon ride has been a proud Champion Event Member of Bicycle Colorado, supporting advocacy work across Colorado for safer biking. \nIn addition to a great experience on your bike, each participant will receive: \n\nCommemorative Cycling Jersey or Tech Tee\nEntry into the Colorado National Monument\nBike plate & bib\nAmply stocked aid stations with healthy and energizing refreshments\nPost-ride celebration to include lunch, beer garden, expo, and entertainment\nA chance to win valuable prizes\n\nTour of The Moon Post-Ride Celebration\nStick around after the Tour of the Moon ride for the Harvest Moon Celebration, complete with an expo, lunch, live entertainment, and beer garden. Check out the latest cycling gear, accessories, and nutrition products. You\u2019ll find great bargains on apparel, equipment, and more. Inform your friends and family that the expo is also open during the ride itself, so while you are on the course, they can enjoy the exhibits. \nLunch is open to all Tour of the Moon participants. The tag off your bib is your lunch ticket, so please keep that intact until after lunch. \nExtra tickets to the post-ride meal will also be available for friends and family.\u00a0 You may purchase them at the event or when you register online. \n\nRegister Here \nView Event Website",
+  "URL": "https://bicyclecolorado.org/event/tour-of-the-moon-2027/",
+  "LOCATION": "Grand Junction Convention Center, 159 Main St, Grand Junction, 81501, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/TouroftheMoon-RideCollective-PMW-1061085.jpg",
+  "ORGANIZER": "MAILTO:support@theridecollective.com"
+ },
+ {
+  "DTSTART": [
+   "2027-09-18",
+   true
+  ],
+  "DTEND": [
+   "2027-09-19",
+   true
+  ],
+  "DTSTAMP": "20261222T195012Z",
+  "CREATED": "20261222T195010Z",
+  "LAST-MODIFIED": "20261222T195012Z",
+  "UID": "10001838-1821225600-1821311999@bicyclecolorado.org",
+  "SUMMARY": "Tour De Vineyards",
+  "DESCRIPTION": "Celebrate the beginnings of fall with a scenic tour of Colorado Wine Country on September 18.\u00a0 Choose between a leisurely 23-mile route along the Palisade Fruit & Wine Byway or the more challenging 58-mile course that adds on a loop up and over Reeder Mesa. \nBoth routes showcase the splendor of the Grand Valley and the beauty of the Western Slope. Chock-full of wineries, vineyards, orchards, and mesas, our 32nd annual tour has a little something for everyone. After a good ride, enjoy a hearty meal right at the finish line in downtown Palisade and then head over to the Colorado Mountain Winefest (you will need a separate ticket), held just a few blocks away at Riverbend Park. \n \n\nRegister Here \nView Event Website",
+  "URL": "https://bicyclecolorado.org/event/tour-de-vineyards-2027/",
+  "LOCATION": "Palisade, CO, Palisade, United States",
+  "CATEGORIES": "Road",
+  "ATTACH": "https://bicyclecolorado.org/wp-content/uploads/2026/12/TDV2025-WebandSocial-DesertDigitalCreative-1311169.webp",
+  "ORGANIZER": "MAILTO:support@theridecollective.com"
  },
  {
   "DTSTART": [
