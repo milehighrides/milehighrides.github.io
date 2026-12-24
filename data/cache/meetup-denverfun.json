@@ -1,48 +1,8 @@
 [
  {
-  "UID": "event_317695852@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
-  "DTSTART": [
-   "2026-12-23T17:45",
-   false
-  ],
-  "DTEND": [
-   "2026-12-23T19:15",
-   false
-  ],
-  "SUMMARY": "Running Group - Belleview Elementary School and Cherry Creek State Park",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**When and where**\nWe **leave** the Belleview Elementary School parking lot at **5:45 PM**, so please try to arrive a few minutes before then. If you are running late or can't find us, leave a comment or send a DM!\n\n**Pace and distance**\nOur typical run is around 4.5 miles at a steady 9-11:00 minute/mile pace. However, this varies depending on who shows up!\n\n**Group size**\nWe usually have around 5-10 people attend, depending on the weather and season. Many of us have been coming for years; some people come every week, while others come less frequently.\n\n**About us**\nThis is a small, dedicated running group that's been meeting consistently for several years (formerly under Colorado Runs). We're a friendly, tight-knit group that welcomes new members who are looking to make friends, train for races, or find consistent running partners.\n\nCome join us if this sounds like a good fit for your running goals! We look forward to meeting you!",
-  "URL": "https://www.meetup.com/denverfun/events/317695852/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261204T011230Z",
-  "LAST-MODIFIED": "20261204T011230Z",
-  "CLASS": "PUBLIC"
- },
- {
-  "UID": "event_313784702@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
-  "DTSTART": [
-   "2026-12-23T20:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-23T23:00",
-   false
-  ],
-  "SUMMARY": "Stampede Ladies Night \u2013 Country Dancing & Free Drinks! \ud83e\udd20\ud83d\udc83",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n**Social Country Dancing at Stampede \u2013 Ladies Night Special!**\nJoin the Denver Fun Young Adults crew (20s\u201340s) for a fun Wednesday night of country line dancing, partner dancing, and great vibes at the iconic Stampede Club!\n\n**Event Highlights**:\n\n* **Ladies Night perks** \u2014 Ladies get **2 free drinks** with entry!\n* **Free dance lessons** \u2014 Line dancing starts at 6:30 PM (with instructor Laurie Burkhardt or similar\u2014beginner-friendly!).\n* **Social dancing** \u2014 The floor heats up around 7:30\u20138 PM and goes late. I usually arrive around 8 PM or later to jump straight into the social part\u2014perfect if you're not doing lessons.\n* **Music & Vibe** \u2014 Live country DJ, huge dance floor, mechanical bull, multiple bars, and a mix of line dancing + two-step/partner dancing. Casual, energetic, and welcoming to all levels.\n* **Food & Extras** \u2014 Grill menu available (burgers, wings, etc.) if you get hungry.\n\n**Details**:\n\n* **Date**: Every Wednesday (I'll probably do once a month)\n* **Time**: Doors open at 6:00 PM \\| Lessons 6:30\u20137:30 PM \\| Social dancing \\~8 PM onward\n\n(I show up around 8:30-9 pm because that's when it gets busy, and I have a small group beforehand)\n\n* **Location**: Stampede Club 2430 South Havana St., Aurora, CO 80014 (About 30\u201345 min drive from Castle Rock/Denver\u2014free parking lot!)\n* **Cover**: $10 (often discounted or waived for ladies on specials\u2014check door)\n* **Meetup Spot**: I'll try to gather by the tables close to the front of the Ladies/Men restrooms (right when you walk inside and enter the dance floor, I'm most likely to be dancing)\n\n**Tips for Newbies**:\n\n* Dress: Country casual (boots encouraged, jeans/comfy shoes for dancing)\n* Age: 21+ with valid ID\n* Bring: Comfortable dance shoes (no rubber soles), friends, and your energy!\n* First time? Arrive early for lessons or later like me\u2014no pressure!\n\nRSVP so we can spot you in the crowd! Tag friends who love country vibes or want to try line dancing. Let's boot-scoot and mingle! \ud83e\udd20\ud83d\udd7a\n\nQuestions? Comment below or DM me. See you on the dance floor!\n#DenverCountryDancing #StampedeLadiesNight #LineDancingDenver #DenverYoungAdults #CountryNightOut #DenverFun",
-  "URL": "https://www.meetup.com/denverfun/events/313784702/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20260315T173739Z",
-  "LAST-MODIFIED": "20260315T173739Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317714304@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2026-12-25T09:00",
    false
@@ -62,7 +22,7 @@
  {
   "UID": "event_317723279@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2026-12-26T06:00",
    false
@@ -82,7 +42,7 @@
  {
   "UID": "event_317804140@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2026-12-27T17:00",
    false
@@ -102,7 +62,7 @@
  {
   "UID": "event_317915167@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2026-12-28T17:00",
    false
@@ -122,7 +82,7 @@
  {
   "UID": "event_317783155@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2026-12-30T17:45",
    false
@@ -142,7 +102,7 @@
  {
   "UID": "event_317785224@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2027-01-01T09:00",
    false
@@ -162,7 +122,7 @@
  {
   "UID": "event_316681246@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -182,7 +142,7 @@
  {
   "UID": "event_317545328@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261223T184152Z",
+  "DTSTAMP": "20261224T182023Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -197,6 +157,46 @@
   "STATUS": "CONFIRMED",
   "CREATED": "20261123T010148Z",
   "LAST-MODIFIED": "20261123T010148Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317750372@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261224T182023Z",
+  "DTSTART": [
+   "2027-01-02T06:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-02T19:00",
+   false
+  ],
+  "SUMMARY": "Ikon/Epic Ski Resort Carpooling",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nEvent is cross posted here: [Mile High Adventures](https://www.meetup.com/milehighadventures/)\n\nFewer cars on I-70, better conversation on the drive, and someone to ride the first chair with.\n\n\ud83d\uddfa\ufe0f Meeting spot:\nWe meet near the back section closest to I-70 section EE as the buses often block the other areas during the season. https://maps.app.goo.gl/F7uSW9Cxi2jSRMaa8?g_st=ic\n\nThis is our standing ski and ride carpool. Epic and Ikon pass holders meet at the Wooly Mammoth Park-n-Ride, sort into cars by resort, and head up together. Skiers and snowboarders both welcome.\nIn winter, the drive is half the excitement! Ninety plus minutes in a car with good people beats ninety plus minutes alone with a traffic map.\n\n\ud83d\udcdd GAMEPLAN\n6:00am: Meet at the Wooly Mammoth Park-n-Ride, I-70 & CO-58, Golden\n6:00 to 6:15am: Sort into cars by pass and resort, load gear\n6:15am: Cars roll. I-70 does not wait, so neither can we.\nAll day: Ski or ride with your car, or split off and meet back at an agreed time\n4:30pm: Cars head back. Each car sets its own time before splitting up.\n\n\ud83d\ude97 HOW THE CARS SORT\nEpic cars: Breckenridge, Keystone, Vail\nIkon cars: Copper, Arapahoe Basin, Winter Park\nMixed cars: Keystone and A-Basin sit about ten minutes apart on US-6, so one car can drop at both.\nComment below with four things: Epic or Ikon, which resort, driving or riding, and open seats if you are driving.\n\n\u26a0\ufe0f CARPOOL GROUND RULES\nRiders split gas and parking with the driver. Settle up before the drive home so nobody has to chase anyone.\nYou ride home in the car you came up in. Agree on a meeting time and place before anyone clicks into a binding.\n\n\ud83d\ude97 Drivers: AWD or 4WD with good (>3/16\") tread, and mountain plus a snowflake or \"M+S\" or real snow tires are required to drive. Colorado's Traction Law is enforced on I-70, and one car stuck on a hill ruins the day for everyone in it and behind it. Drivers stay sober. Apr\u00e8s is allowed, just not for the person holding the keys.\nSeveral resort lots now require paid parking reservations on weekends and holidays. Drivers, check your resort's parking page before the day.\n\nIf you are driving during a storm we highly recommend tire chains for all 4 tires as this will allow you to go around the mess that I-70 becomes. Also avoid I-70 in major storms or risk sleeping on it overnight. Also practice putting them on before you need to put them on!\n\n\ud83c\udf92 WHAT TO BRING\n\\* Pass, loaded and in your pocket\n\\* Helmet and goggles\n\\* Layers. The base area is a different climate than Golden.\n\\* Water and snacks for the car\n\\* A boot bag to keep your driver's car clean\n\\* Gas and parking money or venmo\n\\* Smiles: Definitely!\n\n\ud83e\udd1d HOW WE RIDE\nWe ski and ride in crews at similar levels and regroup at the bottom of every lift, and for lunch if possible. Nobody goes into the trees or off-piste alone. If your crew goes into the trees, you stay with your buddies all the way down and keep each other in sight the whole time. No waiting at the bottom and finding out later that someone is upside down in a tree well.\n\nIf someone wants a mellower run, that is always a fine call, and ideally someone goes with them. Come as you are. This is a group for people who like moving outside and talking about real things, not a race.\n\n\ud83d\udcac STAY CONNECTED\nJoin our WhatsApp to connect, share, and suggest events, or learn about or smaller group overnight ski trips: speak to an organizer at an event to get connected. The links intentionally do not work otherwise.\n\n\ud83d\udccc RSVP & ATTENDANCE\nSeats are limited by cars. If you RSVP and show up late, expect to be possibly left behind as we don't wait.",
+  "URL": "https://www.meetup.com/denverfun/events/317750372/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261208T165727Z",
+  "LAST-MODIFIED": "20261208T165727Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317417154@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261224T182023Z",
+  "DTSTART": [
+   "2027-01-02T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-02T13:00",
+   false
+  ],
+  "SUMMARY": "Hike with Zhen: \ud83e\udd7e\ud83c\udf04",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nJoin us for a scenic hike at\n\nDeer creek canyon park\n\n\ud83c\udfde\ufe0f It's a great way to enjoy stunning views, rolling hills, and connect with other nature lovers. \ud83c\udf32\ud83d\udc65\n\n**\\*\\*When:\\*\\*** 8:15 AM - 12:00 PM (about 3 hours 40 minutes, depending on the trail) \u23f0\u26f0\ufe0f\n\n**\\*\\*Where:\\*\\** parking lot \ud83d\udccd\ud83d\uddfa\ufe0f\n\n**\\*\\*Who:\\*\\*** All hiking enthusiasts (beginner to moderate levels welcome!) \ud83d\udeb6\u200d\u2642\ufe0f\ud83d\udeb6\u200d\u2640\ufe0f\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66\n\n**\\*\\*What to Bring:\\*\\***\n\\- Sturdy hiking shoes or boots \ud83e\udd7e\ud83d\udc5f\n\\- Water \\(Bring EXTRA\\) and snacks \ud83d\udca7\ud83c\udf4e\ud83e\udd6a\n\\- Sunscreen and a hat \\(for exposed sections\\) \ud83e\uddf4\ud83e\udde2\ud83d\ude0e\n\\- Optional: Trekking poles and a camera for the views \ud83d\udcf8\ud83d\udd2d\n\\- Leashed dogs are welcome\\! \ud83d\udc36\ud83d\udca6\n\n**\\*\\*Carpool:\\*\\***\n\\- I live in Littleton/Centennial and can offer rides\\! \ud83d\ude97 DM me if interested in carpooling to the trailhead\\. \ud83d\udce9\n\n**\\*\\*Details:\\*\\***\n\\- Meet in the Trailhead parking lot\n\\- Look for us near the trail sign\\! \ud83d\udea9\ud83c\udd7f\ufe0f\n\\- We'll hike at a relaxed pace\\, enjoying the scenery and chatting\\. \ud83d\ude0d\ud83c\udf04\n\\- Expect some steep sections; moderate fitness helps\\, but we'll support everyone\\. \ud83e\udd1d\ud83d\udcaa\n\\- Watch for trail condition updates\\, as rain can create muddy areas\\. \ud83c\udf27\ufe0f\ud83d\uded1\n\n**\\*\\*RSVP:\\*\\*** Comment below or DM to let us know you're coming or arriving late so we can plan. Drop-ins are fine too! \ud83d\udce9\u2709\ufe0f\nLet's hit the trails, breathe fresh air, and make new friends under the Colorado sky. \ud83c\udf32\u2728\ud83c\udf1e Questions? Ask below. See you there! \ud83e\udd7e\ud83c\udfde\ufe0f\n\n**\\*\\*Note:\\*\\*** If more than 14 people show up, we'll split into two groups: one going left off the trail and one to the right. This keeps us under the 14-person group limit on the trails.",
+  "URL": "https://www.meetup.com/denverfun/events/317417154/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261113T211809Z",
+  "LAST-MODIFIED": "20261113T211809Z",
   "CLASS": "PUBLIC"
  }
 ]
