@@ -1,28 +1,8 @@
 [
  {
-  "UID": "event_317714304@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
-  "DTSTART": [
-   "2026-12-25T09:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-25T12:00",
-   false
-  ],
-  "SUMMARY": "Friday Caffeine and Coworkers",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\n\u2615 End the week somewhere better than your kitchen table.\nEvery Friday we take over a corner of a local coffee shop, grab a good drink, and get real work done side by side. Bring your laptop, your to-do list, or the project you keep promising yourself you'll finish. \ud83d\udcbb Remote workers, freelancers, founders, grad students, and anyone with a flexible Friday are welcome.\n\n\ud83d\udee0\ufe0f HOW IT WORKS\n\u2615 Arrive, order something, and say hi\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83c\udfaf Optional: share one thing you want to finish today, then check in on it before you leave\n\n\ud83d\ude4c WHY COME\nWorking alone all week gets old. A little shared focus makes the hours go faster, and the conversations on breaks tend to be the good kind: what people are building, where they're hiking this weekend, what they're reading, what they're working through. \ud83d\udcda\ud83e\udd7e\nIt's also the easiest way to meet the group if you haven't made it to a hike or pickleball night yet. No need to be \"on.\" Show up, do your thing, and connect when it feels natural. \ud83e\udd1d\n\n\ud83d\udcac Our WhatsApp community is invite-only, and invites happen in person. Come say hi and ask your organizer to add you!\n\n\ud83d\udcdd A FEW NOTES\n\ud83e\uddfe Please buy something. The shop is sharing its space with us, so let's be great guests.\n\ud83c\udfa7 Please respect anyone with headphones on and keep interruptions to a minimum.\n\ud83d\udeaa Come and go as your day needs. Stay for an hour or the whole session.\n\ud83d\udeab This is coworking, not networking. Leave the pitch and the business cards at home and just get to know people.\n\ud83d\udcde Take calls outside so everyone else can stay focused.\n\n\ud83c\udfd4\ufe0f Lots of us head into the weekend with plans to get outside, so if you're looking for a trail or ski buddy for Saturday, this is a good place to find one. \u26f7\ufe0f See you Friday! \u2615\u2728",
-  "URL": "https://www.meetup.com/denverfun/events/317714304/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261205T161842Z",
-  "LAST-MODIFIED": "20261205T161842Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317723279@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2026-12-26T06:00",
    false
@@ -42,7 +22,7 @@
  {
   "UID": "event_317804140@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2026-12-27T17:00",
    false
@@ -62,7 +42,7 @@
  {
   "UID": "event_317915167@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2026-12-28T17:00",
    false
@@ -82,7 +62,7 @@
  {
   "UID": "event_317783155@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2026-12-30T17:45",
    false
@@ -102,7 +82,7 @@
  {
   "UID": "event_317785224@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2027-01-01T09:00",
    false
@@ -122,7 +102,7 @@
  {
   "UID": "event_316681246@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -142,7 +122,7 @@
  {
   "UID": "event_317545328@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -162,16 +142,16 @@
  {
   "UID": "event_317750372@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
-   "2027-01-02T06:00",
+   "2027-01-03T06:00",
    false
   ],
   "DTEND": [
-   "2027-01-02T19:00",
+   "2027-01-03T19:00",
    false
   ],
-  "SUMMARY": "Ikon/Epic Ski Resort Carpooling",
+  "SUMMARY": "Winter Park Ski Resort Carpooling",
   "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nEvent is cross posted here: [Mile High Adventures](https://www.meetup.com/milehighadventures/)\n\nFewer cars on I-70, better conversation on the drive, and someone to ride the first chair with.\n\n\ud83d\uddfa\ufe0f Meeting spot:\nWe meet near the back section closest to I-70 section EE as the buses often block the other areas during the season. https://maps.app.goo.gl/F7uSW9Cxi2jSRMaa8?g_st=ic\n\nThis is our standing ski and ride carpool. Epic and Ikon pass holders meet at the Wooly Mammoth Park-n-Ride, sort into cars by resort, and head up together. Skiers and snowboarders both welcome.\nIn winter, the drive is half the excitement! Ninety plus minutes in a car with good people beats ninety plus minutes alone with a traffic map.\n\n\ud83d\udcdd GAMEPLAN\n6:00am: Meet at the Wooly Mammoth Park-n-Ride, I-70 & CO-58, Golden\n6:00 to 6:15am: Sort into cars by pass and resort, load gear\n6:15am: Cars roll. I-70 does not wait, so neither can we.\nAll day: Ski or ride with your car, or split off and meet back at an agreed time\n4:30pm: Cars head back. Each car sets its own time before splitting up.\n\n\ud83d\ude97 HOW THE CARS SORT\nEpic cars: Breckenridge, Keystone, Vail\nIkon cars: Copper, Arapahoe Basin, Winter Park\nMixed cars: Keystone and A-Basin sit about ten minutes apart on US-6, so one car can drop at both.\nComment below with four things: Epic or Ikon, which resort, driving or riding, and open seats if you are driving.\n\n\u26a0\ufe0f CARPOOL GROUND RULES\nRiders split gas and parking with the driver. Settle up before the drive home so nobody has to chase anyone.\nYou ride home in the car you came up in. Agree on a meeting time and place before anyone clicks into a binding.\n\n\ud83d\ude97 Drivers: AWD or 4WD with good (>3/16\") tread, and mountain plus a snowflake or \"M+S\" or real snow tires are required to drive. Colorado's Traction Law is enforced on I-70, and one car stuck on a hill ruins the day for everyone in it and behind it. Drivers stay sober. Apr\u00e8s is allowed, just not for the person holding the keys.\nSeveral resort lots now require paid parking reservations on weekends and holidays. Drivers, check your resort's parking page before the day.\n\nIf you are driving during a storm we highly recommend tire chains for all 4 tires as this will allow you to go around the mess that I-70 becomes. Also avoid I-70 in major storms or risk sleeping on it overnight. Also practice putting them on before you need to put them on!\n\n\ud83c\udf92 WHAT TO BRING\n\\* Pass, loaded and in your pocket\n\\* Helmet and goggles\n\\* Layers. The base area is a different climate than Golden.\n\\* Water and snacks for the car\n\\* A boot bag to keep your driver's car clean\n\\* Gas and parking money or venmo\n\\* Smiles: Definitely!\n\n\ud83e\udd1d HOW WE RIDE\nWe ski and ride in crews at similar levels and regroup at the bottom of every lift, and for lunch if possible. Nobody goes into the trees or off-piste alone. If your crew goes into the trees, you stay with your buddies all the way down and keep each other in sight the whole time. No waiting at the bottom and finding out later that someone is upside down in a tree well.\n\nIf someone wants a mellower run, that is always a fine call, and ideally someone goes with them. Come as you are. This is a group for people who like moving outside and talking about real things, not a race.\n\n\ud83d\udcac STAY CONNECTED\nJoin our WhatsApp to connect, share, and suggest events, or learn about or smaller group overnight ski trips: speak to an organizer at an event to get connected. The links intentionally do not work otherwise.\n\n\ud83d\udccc RSVP & ATTENDANCE\nSeats are limited by cars. If you RSVP and show up late, expect to be possibly left behind as we don't wait.",
   "URL": "https://www.meetup.com/denverfun/events/317750372/",
   "STATUS": "CONFIRMED",
@@ -180,23 +160,43 @@
   "CLASS": "PUBLIC"
  },
  {
-  "UID": "event_317913562@meetup.com",
+  "UID": "event_317963256@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261225T182151Z",
+  "DTSTAMP": "20261226T172206Z",
   "DTSTART": [
-   "2027-01-03T17:30",
+   "2027-01-03T17:00",
    false
   ],
   "DTEND": [
    "2027-01-03T19:00",
    false
   ],
-  "SUMMARY": "Church with Zhen / Flatirons Lighting Op",
-  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nChurch with Zhen / Flatirons Lighting Op\nJoin Zhen and friends from Denver Fun Young Adults for the Sunday evening service at Flatirons Community Church's Denver Campus. Zhen will be serving on the lighting team (Lighting Op) during the service, so this is a chance to attend church together, support Zhen behind the scenes, meet new people, and enjoy a welcoming community hangout.\nSchedule:\n5:30 PM - 7:00 PM: Flatirons service in the auditorium, featuring live worship music and an impactful message. Zhen will be operating lights during the service.\nLocation:\nFlatirons Community Church Denver Campus\n2700 S Downing St, Denver, CO 80210\nWhat to expect:\nA friendly, welcoming environment, great music, an encouraging message, and good company. Whether you attend church regularly, are exploring faith, or are simply curious, you are welcome here. Come as you are - no need to bring anything.\nHow to find us:\nArrive a few minutes early and look for Zhen / Denver Fun Young Adults members in the lobby before the service, or message Zhen through Meetup if you cannot find the group. After the service, feel free to stick around briefly to say hello once Zhen wraps up with the lighting team.\nWe can't wait to see you there!",
-  "URL": "https://www.meetup.com/denverfun/events/317913562/",
+  "SUMMARY": "Church with Zhen, Free Food & Community Hangout",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nChurch with Zhen, Free Food & Community Hangout!! \ud83c\udfaa\ud83c\udfaa\ud83c\udfaa\n\nJoin us for a fantastic opportunity to connect and meet new people! We are gathering at Flatirons Church for an evening of community and fellowship.\n\n**Event Schedule:**\n\n* **5:00 PM \u2013 6:00 PM: Free Food & Hangout** Kick off the evening by grabbing a bite to eat (it\u2019s on us!), hanging out in the lobby, and getting to know others in a relaxed, social atmosphere.\n* **5:30 PM \u2013 7:00 PM: Flatirons Service** Head into the auditorium for the service, featuring energetic worship songs followed by an impactful worship message.\n\n**Location:** Flatirons Community Church Denver Campus. 2700 S Downing St, Denver, CO 80210\n\n**What to Expect:** A welcoming environment, great music, casual conversation, and free food! Whether you are a regular attendee or just curious, everyone is welcome. Just look for the Meetup sign in the lobby near the food stations when you arrive.\nWe can\u2019t wait to see you there!",
+  "URL": "https://www.meetup.com/denverfun/events/317963256/",
   "STATUS": "CONFIRMED",
-  "CREATED": "20261221T210516Z",
-  "LAST-MODIFIED": "20261221T210516Z",
+  "CREATED": "20261226T033031Z",
+  "LAST-MODIFIED": "20261226T033031Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317911108@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261226T172206Z",
+  "DTSTART": [
+   "2027-01-04T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-04T20:00",
+   false
+  ],
+  "SUMMARY": "\ud83c\udfd3 Pickleball Social \u2013 All Levels Welcome! Make New Friends with Zhen !",
+  "DESCRIPTION": "Denver Fun Young Adults 20s to 40s\nReady to swap the couch for the court and make some awesome new friends?\nWhether you\u2019re a total beginner who just bought a paddle, an intermediate looking for a regular crew, or a seasoned expert ready to show off your spin, **this is your spot.**\n\nwe\u2019re gathering for casual, social, and fun pickleball. No pressure, no judgment\u2014just good vibes and great games.\n\n\\#\\#\\# \ud83d\udccd Where to Find Us\n\n* **Location: SSIA indoors ($5 entrance fee)**\n* **Exact Spot:** Look for Zhen and a group of friendly people holding paddles near the courts or under the shade structures! Read comments to see what courts we are on.\n* Text Zhen @ +19706319482 if you have any questions\n\n\\#\\#\\# \ud83d\udd52 When\n\n* Come when you can, leave when you must.\n\n\\#\\#\\# \ud83d\udc5f What to Expect\n* **All Skill Levels Welcome:** We love mixing beginners and intermediates to keep it social, but we can also set up competitive games for the experts.\n* **Open Rotation:** We\u2019ll rotate players after games so everyone gets a chance to play and meet new people. Stack your paddles to play!\n* **First-Come, First-Served:** The courts are public and unreserved, so flexibility is the name of the game!\n\n\\#\\#\\# \ud83c\udf92 What to Bring\n\n* [ ] **Your Paddle** (If you don't have one, message us\u2014someone might have a spare! I usually have a spare)\n* [ ] **Water / Hydration**\n* [ ] **Sunscreen & Hat** (Safety first!)\n* [ ] **A Good Attitude**\n* [ ] **Snacks to Share with Friends and Socialize**\n\n\\> **\u26a0\ufe0f Quick Note:** There\u2019s no official court sign-up needed\u2014just show up! However, **please RSVP here** so we can track rough numbers and know how many courts to claim.\n\nGot questions? Drop a comment or message Zhen directly. See you on the courts! \ud83c\udfd3\u2600\ufe0f\n\n**Categories:** Sports & Fitness \\| Pickleball \\| Outdoor Activities \\| Socializing & Making Friends",
+  "URL": "https://www.meetup.com/denverfun/events/317911108/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261221T175559Z",
+  "LAST-MODIFIED": "20261221T175559Z",
   "CLASS": "PUBLIC"
  }
 ]
