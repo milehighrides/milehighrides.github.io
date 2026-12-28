@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "UID": "event_317997055@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261228T215949Z",
+  "DTSTART": [
+   "2026-12-31T10:30",
+   false
+  ],
+  "DTEND": [
+   "2026-12-31T13:30",
+   false
+  ],
+  "SUMMARY": "Last DBTC Ride of the Year with Bill",
+  "DESCRIPTION": "Denver Bicycle Touring Club  - DBTC\n**10:30 AM FUN + H1, 22miles, 550 feet gain \u2013 The forecast is for upper 50's and sunny.** Meet Bill Monroe at Village Greens Park 9501 E. Union Ave, Greenwood Village. We will ride north on the CC Trail and then west/south on the Highline Canal Trail to Quincy and then east through the Tech Center back to the start. I promise that ebike riders will not get arrested in Cherry Hills Village. This ride has little elevation game but will be at a good pace. This may be the last ride of the year for the club. [https://www.komoot.com/tour/3437878092](https://www.komoot.com/tour/3437878092)",
+  "URL": "https://www.meetup.com/denver-bicycle-touring-club/events/317997055/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261228T213700Z",
+  "LAST-MODIFIED": "20261228T213700Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_317980170@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261228T215949Z",
+  "DTSTART": [
+   "2027-01-01T11:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-01T14:00",
+   false
+  ],
+  "SUMMARY": "HAPPY NY RIDE with Donald",
+  "DESCRIPTION": "Denver Bicycle Touring Club  - DBTC\n**11:00 AM Intermediate H2-NW-26-+1005\u2019 elevation gain.** Crown Hill Park \u2013 26th and Garland St. Please gather at the restroom. Ride with GPS link:\n[https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg](https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg)\nI will be most likely riding to the start. Please be ready to ride on time. A signed DBTC ride waiver will be required at the start. A sample of the DBTC waiver is available on the DBTC website. See link.\n[https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf](https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf)\nWet/Icey roads with temperatures\u2019 below 40 degrees will cancel. Text me with questions.\nDonald \u2013 720-785-0616",
+  "URL": "https://www.meetup.com/denver-bicycle-touring-club/events/317980170/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261227T182129Z",
+  "LAST-MODIFIED": "20261227T182129Z",
+  "CLASS": "PUBLIC"
+ }
+]
