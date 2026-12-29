@@ -2,7 +2,7 @@
  {
   "UID": "event_317997055@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261228T215949Z",
+  "DTSTAMP": "20261229T193851Z",
   "DTSTART": [
    "2026-12-31T10:30",
    false
@@ -22,17 +22,17 @@
  {
   "UID": "event_317980170@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261228T215949Z",
+  "DTSTAMP": "20261229T193851Z",
   "DTSTART": [
    "2027-01-01T11:00",
    false
   ],
   "DTEND": [
-   "2027-01-01T14:00",
+   "2027-01-01T13:00",
    false
   ],
-  "SUMMARY": "HAPPY NY RIDE with Donald",
-  "DESCRIPTION": "Denver Bicycle Touring Club  - DBTC\n**11:00 AM Intermediate H2-NW-26-+1005\u2019 elevation gain.** Crown Hill Park \u2013 26th and Garland St. Please gather at the restroom. Ride with GPS link:\n[https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg](https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg)\nI will be most likely riding to the start. Please be ready to ride on time. A signed DBTC ride waiver will be required at the start. A sample of the DBTC waiver is available on the DBTC website. See link.\n[https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf](https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf)\nWet/Icey roads with temperatures\u2019 below 40 degrees will cancel. Text me with questions.\nDonald \u2013 720-785-0616",
+  "SUMMARY": "DBTC New Year's day Ride with Donald",
+  "DESCRIPTION": "Denver Bicycle Touring Club  - DBTC\n**11:00 AM Intermediate H2-NW-26-+1135\u2019 elevation gain.** Crown Hill Park \u2013 26th and Garland St. Please gather at the restroom. Ride with GPS link:\n[https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg](https://ridewithgps.com/routes/57905924?via=oFuXKnJ0M2ybVGh9JUvKLg)\nI will be most likely riding to the start. Please be ready to ride on time. A signed DBTC ride waiver will be required at the start. A sample of the DBTC waiver is available on the DBTC website. See link.\n[https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf](https://dbtc.wildapricot.org/resources/Documents/PDF/RL_Resources/DBTC%20Ride%20Waivers/DBTC%20Ride%20Waiver%202026.pdf)\nWet/Icey roads with temperatures\u2019 below 40 degrees will cancel. Text me with questions.\nDonald \u2013 720-785-0616",
   "URL": "https://www.meetup.com/denver-bicycle-touring-club/events/317980170/",
   "STATUS": "CONFIRMED",
   "CREATED": "20261227T182129Z",
