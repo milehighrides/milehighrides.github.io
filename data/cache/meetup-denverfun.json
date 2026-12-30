@@ -2,7 +2,7 @@
  {
   "UID": "event_317783155@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2026-12-30T17:45",
    false
@@ -22,7 +22,7 @@
  {
   "UID": "event_317785224@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-01T09:00",
    false
@@ -42,7 +42,7 @@
  {
   "UID": "event_316681246@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -62,7 +62,7 @@
  {
   "UID": "event_317545328@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-01T10:00",
    false
@@ -82,7 +82,7 @@
  {
   "UID": "event_317972276@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-01T19:00",
    false
@@ -102,7 +102,7 @@
  {
   "UID": "event_317750372@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-03T06:00",
    false
@@ -122,7 +122,7 @@
  {
   "UID": "event_317963256@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-03T17:00",
    false
@@ -142,7 +142,7 @@
  {
   "UID": "event_317911108@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-04T17:00",
    false
@@ -162,7 +162,7 @@
  {
   "UID": "event_317647888@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-08T09:00",
    false
@@ -182,7 +182,7 @@
  {
   "UID": "event_317887014@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193852Z",
+  "DTSTAMP": "20261230T233652Z",
   "DTSTART": [
    "2027-01-08T09:00",
    false

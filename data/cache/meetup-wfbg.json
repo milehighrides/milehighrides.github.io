@@ -1,8 +1,28 @@
 [
  {
+  "UID": "event_318018463@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261230T233651Z",
+  "DTSTART": [
+   "2027-01-04T13:40",
+   false
+  ],
+  "DTEND": [
+   "2027-01-04T15:40",
+   false
+  ],
+  "SUMMARY": "Movie Matinee \u2013 Mr. Irrelevant, Optional Dinner & Walk",
+  "DESCRIPTION": "WOMEN'S FUN BIKING/E-BIKING, WALKING & MORE!!\n#\n\n**Monday, January 4, 2027**\nLet's start off the New Year with a fun afternoon at the movies, followed by an optional dinner and walk!\n\n**Movie:** Mr. Irrelevant \u2013 The John Tuggle Story\n**Theater:** AMC Bowles Crossing, Littleton\n**Meeting Time:** 1:40 PM in our reserved theater seats.\n\n**About the Movie:**\nBased on an inspiring true story, Mr. Irrelevant follows John Tuggle, the very last player selected in the 1983 NFL draft by the New York Giants. Despite the odds against him, his determination, courage and positive attitude earn him the respect of his coaches and teammates.\nIt's much more than a football movie. It's a heartwarming and emotional story about hope, perseverance, love and overcoming life's challenges.\n**Rated:** PG-13\n**Running Time:** 2 hours and 5 minutes\n\n\ud83c\udf9f\ufe0f **Purchasing Your Ticket:**\nOnce I see your RSVP, I will send you my seat number so you can purchase your ticket nearby. Hopefully, we can all sit together! We will meet at our theater seats.\n\nPlease send me your cell number if you know I don't have it and I will send you mine. Thanks!! **(Remember you can always private message me!)\ud83d\ude42**\n\n**Optional Early Dinner:**\nAfter the movie, we'll head over to Lake House Kitchen + Tavern for some good food, conversation and friendship.\n\n**Optional Walk:**\nWeather and daylight permitting, we can also enjoy a walk around the lake.\n\nFeel free to join us for just the movie or stay for the additional activities.\nLooking forward to spending a wonderful afternoon together and starting off the New Year with friends!\n**Vicky**",
+  "URL": "https://www.meetup.com/womens-fun-biking-group/events/318018463/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261230T154253Z",
+  "LAST-MODIFIED": "20261230T154253Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_304704393@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193851Z",
+  "DTSTAMP": "20261230T233651Z",
   "DTSTART": [
    "2027-11-02T18:00",
    false
@@ -22,7 +42,7 @@
  {
   "UID": "event_300436019@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193851Z",
+  "DTSTAMP": "20261230T233651Z",
   "DTSTART": [
    "2029-01-01T13:00",
    false
@@ -42,7 +62,7 @@
  {
   "UID": "event_300630382@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193851Z",
+  "DTSTAMP": "20261230T233651Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
@@ -62,7 +82,7 @@
  {
   "UID": "event_300630407@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261229T193851Z",
+  "DTSTAMP": "20261230T233651Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false

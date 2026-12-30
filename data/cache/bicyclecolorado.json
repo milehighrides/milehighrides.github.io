@@ -292,6 +292,26 @@
    "2027-09-19",
    true
   ],
+  "DTSTAMP": "20261230T175145Z",
+  "CREATED": "20251220T142118Z",
+  "LAST-MODIFIED": "20261230T175145Z",
+  "UID": "10000011-1821225600-1821311999@bicyclecolorado.org",
+  "SUMMARY": "The Mane Event Gravel Grinder",
+  "DESCRIPTION": "Join Wild Path Racing for a fall gravel ride through the rolling ranch country around Sheridan. Riders can choose from several supported routes, with aid stations along the way and a meal after the ride. Proceeds benefit local nonprofits.",
+  "URL": "https://bicyclecolorado.org/event/mane-event/",
+  "LOCATION": "Sheridan, WY, Sheridan, United States",
+  "CATEGORIES": "Gravel,Races",
+  "ORGANIZER": "MAILTO:info@maneeventgravel.com"
+ },
+ {
+  "DTSTART": [
+   "2027-09-18",
+   true
+  ],
+  "DTEND": [
+   "2027-09-19",
+   true
+  ],
   "DTSTAMP": "20261228T183804Z",
   "CREATED": "20251230T200121Z",
   "LAST-MODIFIED": "20261228T183804Z",
