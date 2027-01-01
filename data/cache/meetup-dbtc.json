@@ -1,28 +1,8 @@
 [
  {
-  "UID": "event_317997055@meetup.com",
-  "SEQUENCE": "1",
-  "DTSTAMP": "20261231T193235Z",
-  "DTSTART": [
-   "2026-12-31T10:30",
-   false
-  ],
-  "DTEND": [
-   "2026-12-31T13:30",
-   false
-  ],
-  "SUMMARY": "Last DBTC Ride of the Year with Bill",
-  "DESCRIPTION": "Denver Bicycle Touring Club  - DBTC\n**10:30 AM FUN + H1, 22miles, 550 feet gain \u2013 The forecast is for upper 50's and sunny.** Meet Bill Monroe at Village Greens Park 9501 E. Union Ave, Greenwood Village. We will ride north on the CC Trail and then west/south on the Highline Canal Trail to Quincy and then east through the Tech Center back to the start. I promise that ebike riders will not get arrested in Cherry Hills Village. This ride has little elevation game but will be at a good pace. This may be the last ride of the year for the club. [https://www.komoot.com/tour/3437878092](https://www.komoot.com/tour/3437878092)",
-  "URL": "https://www.meetup.com/denver-bicycle-touring-club/events/317997055/",
-  "STATUS": "CONFIRMED",
-  "CREATED": "20261228T213700Z",
-  "LAST-MODIFIED": "20261228T213700Z",
-  "CLASS": "PUBLIC"
- },
- {
   "UID": "event_317980170@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261231T193235Z",
+  "DTSTAMP": "20270101T192903Z",
   "DTSTART": [
    "2027-01-01T11:00",
    false
