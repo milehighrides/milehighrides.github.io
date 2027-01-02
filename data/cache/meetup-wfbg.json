@@ -2,7 +2,7 @@
  {
   "UID": "event_318018463@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20270101T192905Z",
+  "DTSTAMP": "20270102T175451Z",
   "DTSTART": [
    "2027-01-04T13:40",
    false
@@ -20,9 +20,29 @@
   "CLASS": "PUBLIC"
  },
  {
+  "UID": "event_318051356@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270102T175451Z",
+  "DTSTART": [
+   "2027-01-07T11:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-07T14:00",
+   false
+  ],
+  "SUMMARY": "A Scenic Cherry Creek Ride to LoHi \u2013 Lunch and Laughs!",
+  "DESCRIPTION": "WOMEN'S FUN BIKING/E-BIKING, WALKING & MORE!!\nHello Bikers!\nJoin me for a fun ride along the Cherry Creek Trail into downtown Denver, with a little excitement along the way and a delicious lunch in LoHi!\n\n**Please Note:** **This ride is intended for E-bike riders and advanced traditional cyclists due to the distance and pace.**\n\n**RIDE DETAILS**\n\n* **Date:** Thursday, January 7\n* **Meet:** 11:00 AM\n* **Roll out:** 11:15 AM\n* **Distance:** Approximately 23 miles round trip\n* **Speed:** Generally around 15 mph, occasionally a little faster\n\n**OUR RIDE**\nWe will start at the Hampden Heights Park parking lot and head north along the Cherry Creek Trail toward downtown Denver. There is very little street riding, with just two small side streets to cross on our way downtown and two additional small streets in LoHi.\nOne of the highlights of our ride will be crossing the 16th Street pedestrian bridge over I-25, where we'll probably stop to take some pictures. Some of our more adventurous bikers may even try to get the truck drivers to honk their horns \u2014 that's always such a hoot!!\nIf you've never experienced this before, it's pretty exciting! You can hear the roar of the traffic below and watch as the vehicles appear to be coming straight toward you before passing underneath the bridge. Pretty cool!\n\n**LUNCH AT MACI CAF\u00c9**\nMaci Caf\u00e9 is a charming little caf\u00e9 located in Denver's Highland (LoHi) neighborhood. It offers a variety of Italian-inspired breakfast and lunch dishes, including:\n\n* Italian panini sandwiches with prosciutto, smoked salmon, spicy coppa and other delicious fillings\n* Salads and quiches\n* Breakfast sandwiches and burritos\n* Freshly brewed coffee and Italian espresso drinks\n\nSeating is on their small outdoor patio, which is especially nice because we can keep an eye on our bikes while enjoying lunch.\n\n**Bike Lock up**\n**Please remember to bring your bike locks and dress appropriately for outdoor dining.**\nThere are nearby metal fences around the trees and along the front and side of the caf\u00e9 where we can secure our bikes.\n\n**MEETUP DIRECTIONS \u2013 PLEASE READ**\nFor the correct parking lot, please enter either of the following into your GPS:\n\n* 3142 Boston Ct., Centennial (a private residence used only as a GPS reference)\n* Intersection of S. Boston and Dartmouth Pl.\n\nOnce you reach this location, turn left into the park parking lot.\n**IMPORTANT: If you simply enter Hampden Heights Park into your GPS, it will not direct you to the parking lot where we are meeting. (It is NOT at the swimming pool parking lot.)**\n\n**A FEW IMPORTANT REMINDERS**\n\n* This is a participate-at-your-own-risk event. By signing up, you acknowledge that you are solely responsible for your own safety and enjoyment.\n* As a courtesy to others, please keep your RSVP current.\n* Please private message me your cell phone number if you have not already done so, and I will send you mine.\n* Please have your emergency contact person's name and phone number clearly labeled inside your helmet.\n\nLet me know if you have any questions.\nLooking forward to another fun ride, good food, great company and a few laughs along the way!\nSee you there!\nVicky",
+  "URL": "https://www.meetup.com/womens-fun-biking-group/events/318051356/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270102T004425Z",
+  "LAST-MODIFIED": "20270102T004425Z",
+  "CLASS": "PUBLIC"
+ },
+ {
   "UID": "event_304704393@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20270101T192905Z",
+  "DTSTAMP": "20270102T175451Z",
   "DTSTART": [
    "2027-11-02T18:00",
    false
@@ -42,7 +62,7 @@
  {
   "UID": "event_300436019@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20270101T192905Z",
+  "DTSTAMP": "20270102T175451Z",
   "DTSTART": [
    "2029-01-01T13:00",
    false
@@ -62,7 +82,7 @@
  {
   "UID": "event_300630382@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20270101T192905Z",
+  "DTSTAMP": "20270102T175451Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
@@ -82,7 +102,7 @@
  {
   "UID": "event_300630407@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20270101T192905Z",
+  "DTSTAMP": "20270102T175451Z",
   "DTSTART": [
    "2039-01-01T01:00",
    false
